@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LKW Trainer (offline)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo">LKW</div>
+      <div>
+        <div class="title">LKW Trainer</div>
+        <div class="sub">Offline • lokale Speicherung • DE/AR</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <label class="control">
+        <span>Thema</span>
+        <select id="topicSelect"></select>
+      </label>
+
+      <button id="resetBtn" class="btn btn-ghost" title="Nur Lernstände löschen (Fragen bleiben)">Reset</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="stats" id="stats"></section>
+
+    <section class="card panel">
+      <div class="panel-head">
+        <div>
+          <div class="panel-title">Jetzt lernen</div>
+          <div class="panel-sub">Wähle den Lernbereich nach Stufe.</div>
+        </div>
+      </div>
+      <div class="level-filters" id="levelFilters"></div>
+    </section>
+
+    <section class="card" id="card">
+      <div class="card-head">
+        <div>
+          <div class="meta" id="meta"></div>
+          <div class="question-status" id="questionStatus"></div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-ghost" id="toggleArBtn">AR anzeigen</button>
+          <button class="btn btn-ghost" id="copyPromptBtn">Prompt kopieren</button>
+        </div>
+      </div>
+
+      <div class="q">
+        <div class="q-de" id="qDe"></div>
+        <div class="q-ar" id="qAr" dir="rtl"></div>
+      </div>
+
+      <div class="answers" id="answers"></div>
+
+      <div class="feedback" id="feedback"></div>
+
+      <div class="footer">
+        <button class="btn" id="nextBtn">Nächste</button>
+      </div>
+    </section>
+
+    <section class="card hidden" id="emptyState">
+      <div class="big">OK</div>
+      <div class="empty-title">Für diese Auswahl gibt es gerade keine Fragen.</div>
+      <div class="empty-sub">Wähle einen anderen Lernbereich oder ein anderes Thema.</div>
+    </section>
+
+    <section class="card panel" id="recentWrongCard">
+      <div class="panel-head">
+        <div>
+          <div class="panel-title">Zuletzt falsch</div>
+          <div class="panel-sub">Diese Fragen waren zuletzt noch unsicher.</div>
+        </div>
+      </div>
+      <div class="recent-list" id="recentWrongList"></div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

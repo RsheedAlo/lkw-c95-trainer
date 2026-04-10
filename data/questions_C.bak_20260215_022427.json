@@ -1,0 +1,7194 @@
+[
+  {
+    "id": 1,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "In welchem Drehzahlbereich des Motors fährt man mit den besten Verbrauchswerten?",
+    "answers_de": [
+      "Bei Leerlaufdrehzahl",
+      "Im am Drehzahlmesser gelb gekennzeichneten Bereich",
+      "Im am Drehzahlmesser rot gekennzeichneten Bereich",
+      "Im am Drehzahlmesser grün gekennzeichneten Bereich"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 1
+    },
+    "needs_review": false
+  },
+  {
+    "id": 2,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie befahren eine Steigung. Wann müssen Sie bei Fahrzeugen mit manuellem Schaltgetriebe\nzurückschalten?",
+    "answers_de": [
+      "Wenn die Drehzahl auf die Leerlaufdrehzahl abgesunken ist",
+      "Wenn die Motordrehzahl trotz Vollgas unter den \"grünen Bereich\" des Drehzahlmessers\nfällt",
+      "Wenn der Motor stark zu vibrieren beginnt",
+      "Wenn die Motordrehzahl bei Vollgas in den \"gelben Bereich\" des Drehzahlmessers steigt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 1
+    },
+    "needs_review": false
+  },
+  {
+    "id": 3,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Folgen für das Drehmoment hat es, wenn mit einer Motordrehzahl außerhalb des\n\"grünen Bereiches\" gefahren wird?",
+    "answers_de": [
+      "Das Drehmoment steigt an",
+      "Das Drehmoment fällt ab",
+      "Das Drehmoment bleibt annähernd gleich",
+      "Das Drehmoment fällt ab und steigt dann wieder an"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 2
+    },
+    "needs_review": false
+  },
+  {
+    "id": 4,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Folgen für den Kraftstoffverbrauch hat es, wenn mit einer Motordrehzahl außerhalb\ndes \"grünen Bereiches\" gefahren wird?",
+    "answers_de": [
+      "Der Kraftstoffverbrauch steigt an",
+      "Der Kraftstoffverbrauch fällt ab",
+      "Der Kraftstoffverbrauch bleibt annähernd gleich",
+      "Der Kraftstoffverbrauch fällt ab und steigt dann wieder an"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 2
+    },
+    "needs_review": false
+  },
+  {
+    "id": 5,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wodurch kann eine Verminderung der schädlichen Anteile im Abgas eines Dieselmotors\nerzielt werden?",
+    "answers_de": [
+      "Durch Nachbehandlung der Abgase mit Wasserstoff",
+      "Durch einen SCR-Katalysator und Zuführung von \"AdBlue\"",
+      "Durch Beimengung von Benzin zum Dieselkraftstoff",
+      "Durch Nachbehandlung der Abgase mit Stickstoff"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 3
+    },
+    "needs_review": false
+  },
+  {
+    "id": 6,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Motorarten werden bei Nutzfahrzeugen hauptsächlich eingesetzt?",
+    "answers_de": [
+      "Ottomotor",
+      "Dieselmotor",
+      "Wasserstoffmotor",
+      "Elektromotor"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 3
+    },
+    "needs_review": false
+  },
+  {
+    "id": 7,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Am Armaturenbrett Ihres Fahrzeuges befindet sich ein Drehzahlmesser. Wofür steht das\ngrüne Kennfeld?",
+    "answers_de": [
+      "Für das niedrigste Drehmoment des Motors",
+      "Für die höchste Leistung des Motors",
+      "Für optimale Bodenhaftung",
+      "Für den spezifisch geringsten Kraftstoffverbrauch des Motors"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 4
+    },
+    "needs_review": false
+  },
+  {
+    "id": 8,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Am Armaturenbrett Ihres Fahrzeuges befindet sich ein Drehzahlmesser. Was zeigt das rote\nKennfeld an?",
+    "answers_de": [
+      "Die niedrigste Leistung des Motors",
+      "Das geringste Drehmoment des Motors",
+      "Das höchste Drehmoment des Motors",
+      "Den Drehzahlbereich, in dem der Motor nicht betrieben werden soll"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 4
+    },
+    "needs_review": false
+  },
+  {
+    "id": 9,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Warum soll der Motor im \"grünen Bereich\" des Drehzahlmessers betrieben werden?",
+    "answers_de": [
+      "Um den geringsten spezifischen Kraftstoffverbrauch des Motors zu nutzen",
+      "Um den höchsten spezifischen Kraftstoffverbrauch des Motors zu erzielen",
+      "Um den Ölverbrauch des Motors gering zu halten",
+      "Um eine möglichst gleichmäßige Abnutzung der Reifen zu erzielen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 5
+    },
+    "needs_review": false
+  },
+  {
+    "id": 10,
+    "ziffer": "1a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wodurch kann eine Verminderung der schädlichen Anteile im Abgas eines Dieselmotors\nerzielt werden?",
+    "answers_de": [
+      "Durch Nachbehandlung der Abgase mit Wasserstoff",
+      "Durch Abgasrückführung in Kombination mit einem Dieselpartikelfilter",
+      "Durch Beimengung von Benzin zum Dieselkraftstoff",
+      "Durch Nachbehandlung der Abgase mit Stickstoff"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 5
+    },
+    "needs_review": false
+  },
+  {
+    "id": 31,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Vorteile hat es, dass die Federspeicherbremsanlage durch Entlüften eingebremst\nwird?",
+    "answers_de": [
+      "Das Fahrzeug kann nicht entwendet werden",
+      "Das Fahrzeug kann auch ohne Druckluft verwendet werden",
+      "Das Fahrzeug bleibt auch bei einem Luftverlust in den Vorratsbehältern eingebremst",
+      "Der Druckluftverbrauch ist geringer als beim Belüften der Radbremszylinder"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 6
+    },
+    "needs_review": false
+  },
+  {
+    "id": 32,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie lenken ein vollbeladenes Fahrzeug. Welche Handlungen schaden der Lenkung?",
+    "answers_de": [
+      "Zu langsames Fahren auf schlechten Straßen",
+      "Lenken am Stand",
+      "Einschlagen der Vorderräder während der Fahrt",
+      "Längere Fahrten mit hohem Tempo auf der Autobahn"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 6
+    },
+    "needs_review": false
+  },
+  {
+    "id": 33,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welches Bremssystem ist bei schweren Nutzfahrzeugen als Betriebsbremse in der Regel\neingebaut?",
+    "answers_de": [
+      "Eine reine Flüssigkeitsbremsanlage",
+      "Eine Druckluftbremsanlage",
+      "Eine elektrische Bremsanlage",
+      "Eine Auflaufbremsanalage"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 7
+    },
+    "needs_review": false
+  },
+  {
+    "id": 34,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wozu dient das Entwässerungsventil an den Vorratsbehältern einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Damit die Funktionstüchtigkeit eines Lufttrockners überprüft werden kann",
+      "Um einen zu geringen Druck in der Anlage ablassen zu können",
+      "Um im Pannenfall den Federspeicherbremszylinder lösen zu können",
+      "Um bei Ausfall der Druckluftversorgung die Anlage fremdbelüften zu können"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 7
+    },
+    "needs_review": false
+  },
+  {
+    "id": 35,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Das Aufpumpen der Vorratsbehälter einer Druckluftbremsanlage dauert wesentlich länger\nals gewöhnlich. Was kann die Ursache dafür sein?",
+    "answers_de": [
+      "Zu hohe Luftfeuchtigkeit im Sommer",
+      "Geringe Lufttemperatur im Winter",
+      "Kondenswasser in den Vorratsbehältern",
+      "Undichtheiten im Vorratssystem"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 8
+    },
+    "needs_review": false
+  },
+  {
+    "id": 36,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ihr Fahrzeug hat eine Druckluftbremsanlage. Woran erkennen Sie einen Tristopzylinder?",
+    "answers_de": [
+      "Am Bremsgestänge",
+      "Er hat drei Zuleitungen",
+      "Er hat zwei Zuleitungen",
+      "Er hat drei getrennte Zylinder"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 8
+    },
+    "needs_review": false
+  },
+  {
+    "id": 37,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Der Vorratsdruck einer Druckluftbremsanlage fällt bei einer Vollbremsung um mehr als 0,7\nbar ab. Welche Ursache kann dies haben?",
+    "answers_de": [
+      "Undichtheit in den Bremskreisen",
+      "Undichtheit in den Vorratskreisen",
+      "Der Kompressor liefert zu wenig Luft",
+      "Eine Überladung einer Fahrzeugachse"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 9
+    },
+    "needs_review": false
+  },
+  {
+    "id": 38,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie fahren mit einem voll beladenen Fahrzeug in einem längeren Gefälle. Wie können Sie die\nWirkung der Verlangsameranlage verstärken?",
+    "answers_de": [
+      "Durch Zurückschalten auf einen niedrigen Getriebegang",
+      "Durch Hochschalten auf einen höheren Getriebegang",
+      "Durch ständiges Betätigen der Betriebsbremsanlage",
+      "Durch vorsichtiges Betätigen der Feststellbremsanlage"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 9
+    },
+    "needs_review": false
+  },
+  {
+    "id": 39,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Die Warnleuchte für den Druckluftvorrat der Bremsanlage leuchtet auf. Was bedeutet das?",
+    "answers_de": [
+      "Der Vorratsdruck ist stark abgesunken",
+      "Der Vorratsdruck ist stark angestiegen",
+      "Der Feuchtigkeitsgehalt der Druckluft ist zu hoch",
+      "Die Kartusche am Lufttrockner muss getauscht werden"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 10
+    },
+    "needs_review": false
+  },
+  {
+    "id": 40,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Die Warnleuchte für den Druckluftvorrat leuchtet auf. Wie verhalten Sie sich?",
+    "answers_de": [
+      "Ich halte an und aktiviere den Fremdbelüftungsanschluss",
+      "Ich fahre weiter und beobachte die Warnleuchte",
+      "Ich fahre weiter und beobachte die Druckmanometer",
+      "Ich halte an und sehe in der Betriebsanleitung nach, was zu tun ist"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 10
+    },
+    "needs_review": false
+  },
+  {
+    "id": 41,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ihr Fahrzeug hat einen technischen Defekt an der Druckluftbremsanlage. Die\nFederspeicherbremse kann wegen eines zu geringen Vorratsdrucks nicht mehr gelöst\nwerden. Was müssen Sie tun, um das Fahrzeug abschleppen zu können?",
+    "answers_de": [
+      "Ich muss den Federspeicher mechanisch oder durch Fremdbelüften lösen",
+      "Nichts, weil das Fahrzeug immer abgeschleppt werden kann",
+      "Ich muss die Antriebsräder abmontieren",
+      "Ich muss die Zuluftleitung am Federspeicherbremszylinder abschließen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 11
+    },
+    "needs_review": false
+  },
+  {
+    "id": 42,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Womit können Sie die Wirkung einer Motorstaubremse abstufen?",
+    "answers_de": [
+      "Mit einem Hebel an der Lenksäule oder einem Schalter am Armaturenbrett",
+      "Mit dem Fußbremspedal",
+      "Mit einem Druckschalter am Schalthebel",
+      "Mit dem Handbremsventil"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 11
+    },
+    "needs_review": false
+  },
+  {
+    "id": 43,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie befahren mit Ihrem voll beladenen Fahrzeug eine längere Gefällestrecke. Welche Gefahr\nbesteht, wenn Sie dabei durchgehend die Betriebsbremse verwenden?",
+    "answers_de": [
+      "Die Radbremsen können überhitzen und ausfallen",
+      "Es besteht keine Gefahr",
+      "Der Druckluftvorrat kann überhitzen",
+      "Die Räder können durch überhitzte Druckluft blockieren"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 12
+    },
+    "needs_review": false
+  },
+  {
+    "id": 44,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie befahren mit Ihrem Fahrzeug eine längere Gefällestrecke. Welche Bremse sollten Sie\nüberwiegend verwenden?",
+    "answers_de": [
+      "Die Betriebsbremse",
+      "Die Verlangsameranlage",
+      "Die Feststellbremse",
+      "Die Hilfsbremse"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 12
+    },
+    "needs_review": false
+  },
+  {
+    "id": 45,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie machen die tägliche Abfahrtskontrolle. Was müssen Sie bei der Druckluftbremsanlage\nkontrollieren?",
+    "answers_de": [
+      "Den Leerweg am Bremspedal",
+      "Ob bei abgestelltem Motor Zischgeräusche aus der Druckluftbremsanlage hörbar sind",
+      "Den Leerweg am Handbremshebel",
+      "Die Prüfstellung am Bremspedal"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 13
+    },
+    "needs_review": false
+  },
+  {
+    "id": 46,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie machen die tägliche Abfahrtskontrolle. Dabei hören Sie bei abgestelltem Motor\nZischgeräusche aus der Druckluftbremsanlage. Wie müssen Sie sich verhalten?",
+    "answers_de": [
+      "Ich repariere die undichte Stelle provisorisch mit einem farbigen Isolierband",
+      "Ich darf das Fahrzeug nicht in Betrieb nehmen und verständige den Zulassungsbesitzer",
+      "Ich fahre bis zum nächsten regulären Werkstatttermin weiter",
+      "Ich fahre weiter und verwende dabei vorwiegend die Verlangsameranlage"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 13
+    },
+    "needs_review": false
+  },
+  {
+    "id": 47,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie überprüfen die Dichtheit der Vorratskreise. Um wieviel darf der Druck in 10 Minuten\nabsinken?",
+    "answers_de": [
+      "5 % des Abschaltdruckes",
+      "Nicht merkbar",
+      "10 % des Abschaltdruckes",
+      "2 % des Abschaltdruckes"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 14
+    },
+    "needs_review": false
+  },
+  {
+    "id": 48,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie überprüfen die Dichtheit des Vorratskreises. Um wie viel darf der Druck in 3 Minuten\nabsinken?",
+    "answers_de": [
+      "Um 2 % des Abschaltdruckes",
+      "Um 10 % des Abschaltdruckes",
+      "Um 5 % des Abschaltdruckes",
+      "Nicht merkbar"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 14
+    },
+    "needs_review": false
+  },
+  {
+    "id": 49,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie fahren mit einem voll beladenen Fahrzeug in einem längeren Gefälle. Woran können Sie\nerkennen, dass die Motorbremswirkung ausreicht?",
+    "answers_de": [
+      "Das Fahrzeug verzögert stark ohne mit der Betriebsbremse zu bremsen",
+      "Die Fahrgeschwindigkeit bleibt ohne zu bremsen annähernd gleich",
+      "Der Motor wird nicht zu heiß",
+      "Ich muss ständig zusätzlich mitbremsen"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 15
+    },
+    "needs_review": false
+  },
+  {
+    "id": 50,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Aufgabe hat das Traktionskontrollsystem?",
+    "answers_de": [
+      "Es verhindert das Zurückrollen des Fahrzeuges beim Anfahren in Steigungen",
+      "Es verhindert das Vorwärtsrollen des Fahrzeuges beim Anfahren in Gefällen",
+      "Es verhindert das Schieben des Fahrzeuges beim Fahren von Kurven",
+      "Es erleichtert das Anfahren bei rutschigen Fahrbahnverhältnissen"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 15
+    },
+    "needs_review": false
+  },
+  {
+    "id": 51,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Aufgabe hat das elektronische Stabilitätssystem \"ESP\"?",
+    "answers_de": [
+      "Es verringert immer den Bremsweg",
+      "Es verringert die Ansprechzeit der Druckluftbremsanlage",
+      "Es vermindert die Schleudergefahr bei rutschigen Fahrbahnverhältnissen",
+      "Es erleichtert einen Fahrstreifenwechsel"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 16
+    },
+    "needs_review": false
+  },
+  {
+    "id": 52,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ihr Fahrzeug ist mit einem Notbremsassistenzsystem ausgestattet. Wann kann dieses System\nversagen?",
+    "answers_de": [
+      "Wenn während der elektronischen Regelung die Betriebsbremse betätigt wird",
+      "Wenn der Abstandssensor verschmutzt ist oder durch die Witterung in seiner Funktion\nbeeinträchtigt wird",
+      "Wenn der Abstandssensor vor jeder Abfahrt nicht mechanisch kalibriert wird",
+      "Wenn während der elektronischen Regelung das Lenkrad zu fest gehalten wird"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 16
+    },
+    "needs_review": false
+  },
+  {
+    "id": 53,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ihr Fahrzeug ist mit einem Abstandsregeltempomat ausgestattet. Was ist der Vorteil dieses\nAssistenzsystems?",
+    "answers_de": [
+      "Auffahrunfälle werden auf jeden Fall verhindert",
+      "Eine höhere Durchschnittsgeschwindigkeit kann erreicht werden",
+      "Stressfreieres Fahren und die Gefahr eines Auffahrunfalles wird verringert",
+      "Das Lenkrad muss während der Fahrt nicht mehr gehalten werden"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 17
+    },
+    "needs_review": false
+  },
+  {
+    "id": 54,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was ist der Unterschied zwischen einem \"Tempomat\" und einem \"Limiter\"?",
+    "answers_de": [
+      "Beim \"Limiter\" muss Gas gegeben werden, um die Geschwindigkeit zu halten. Der\n\"Tempomat\" hält die Geschwindigkeit, auch wenn kein Gas gegeben wird",
+      "Beim \"Tempomat\" muss Gas gegeben werden, um die Geschwindigkeit zu halten. Der\n\"Limiter\" hält die Geschwindigkeit, auch wenn kein Gas gegeben wird",
+      "Keiner. Es handelt sich um zwei unterschiedliche Bezeichnungen für dasselbe\nAssistenzsystem",
+      "Der \"Limiter\" begrenzt die Lenkzeit. Der \"Tempomat\" hält die Geschwindigkeit"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 17
+    },
+    "needs_review": false
+  },
+  {
+    "id": 55,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was ist ein \"ABS\"?",
+    "answers_de": [
+      "Ein Anti-Blockier-System",
+      "Eine hydraulische Strömungsbremse",
+      "Eine automatisch lastabhängige Bremskraftregelung",
+      "Eine Anfahrhilfe"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 18
+    },
+    "needs_review": false
+  },
+  {
+    "id": 56,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was verstehen Sie unter dem \"Abschaltdruck\" einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Der Druck, bei dem der Druckregler den Kompressor in den Lastlauf schaltet",
+      "Der Druck, bei dem der Kompressor stehen bleibt",
+      "Der Druck, ab dem der Kompressor keine Luft in die Vorratsbehälter fördert",
+      "Der Druck, bei dem der Druckregler das Abblasen der Druckluft ins Freie abstellt"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 18
+    },
+    "needs_review": false
+  },
+  {
+    "id": 57,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was verstehen Sie unter dem \"Einschaltdruck\" einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Das ist der Druck, bei dem der Druckregler die vom Kompressor geförderte Luft ins Freie\nlässt",
+      "Das ist der Druck, bei dem der Druckregler die vom Kompressor geförderte Luft wieder in\ndie Luftbehälter lässt",
+      "Das ist der Druck, bei dem der Druckregler den Kompressor in den Leerlauf schaltet",
+      "Das ist der Druck, bei dem der Druckregler das Abblaseventil einschaltet"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 19
+    },
+    "needs_review": false
+  },
+  {
+    "id": 58,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was verstehen Sie unter dem \"Sicherungsdruck\" einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Das ist jener Druck von 11 - 14 bar, bei dem das Sicherheitsventil im Druckregler öffnet,\nwenn der Abschaltvorgang versagt",
+      "Das ist der Selbststabilisierungsdruck eines Kompressors",
+      "Der Druck, bei dem das Fahrzeug sicherheitshalber automatisch abgebremst wird",
+      "Das ist jener Druck, der bei Ausfall eines Druckluftkreises erhalten bleiben muss"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 19
+    },
+    "needs_review": false
+  },
+  {
+    "id": 59,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was verstehen Sie unter dem \"Betriebsdruck\" einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Ist jener Druck, der bei einer Bremsung höchstens erreicht werden kann",
+      "Ist der Druckunterschied zwischen Einschalt- und Abschaltdruck",
+      "Ist ein Druck von 65 % des Abschaltdruckes",
+      "Ist jener Druck, ab dem mit dem Fahrzeug gefahren werden darf"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 20
+    },
+    "needs_review": false
+  },
+  {
+    "id": 60,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was verstehen Sie unter einem \"EBS-Bremssystem\"?",
+    "answers_de": [
+      "Eine Bremsanlage, welche die Bremsenergie elektrisch bereitstellt",
+      "Eine Bremsanlage, die vollständig elektronisch geregelt wird",
+      "Eine Druckluftbremse mit Anti-Blockier-System",
+      "Eine Druckluftbremse mit Bremsdruckkraftbegrenzer"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 20
+    },
+    "needs_review": false
+  },
+  {
+    "id": 61,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was verstehen Sie unter einer \"Druckluftbremsanlage\"?",
+    "answers_de": [
+      "Eine Bremsanlage, bei der die Bremskraft durch Druckluft erzeugt wird",
+      "Eine Bremsanlage, bei der die Bremskraft durch Flüssigkeitsdruck erzeugt wird",
+      "Eine Bremsanlage, bei der die Bremskraft durch Unterdruck erzeugt wird",
+      "Eine Bremsanlage, bei der die Bremskraft elektrisch erzeugt wird"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 21
+    },
+    "needs_review": false
+  },
+  {
+    "id": 62,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was verstehen Sie unter einer ALB-Regelung bei einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Eine Bremsanlage mit Blockierschutz",
+      "Eine Regelung der Bremskraft entsprechend den Witterungsverhältnissen",
+      "Eine Regelung, welche die Bremskraft an den Achsen nach dem Beladungszustand\nautomatisch anpasst",
+      "Eine automatisch selbstnachstellende Bremsanlage"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 21
+    },
+    "needs_review": false
+  },
+  {
+    "id": 63,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was ist eine Verlangsameranlage?",
+    "answers_de": [
+      "Ein System, mit dem der Reifenverschleiß verringert werden kann",
+      "Ein System, mit dem der Motorölverbrauch verringert werden kann",
+      "Ein System, mit dem ein mitgeführter Anhänger alleine abgebremst werden kann",
+      "Ein System, mit dem die Geschwindigkeit verschleißfrei vermindert werden kann"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 22
+    },
+    "needs_review": false
+  },
+  {
+    "id": 64,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Aufgabe hat der Druckregler einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Er regelt die Fördermenge",
+      "Er bestimmt den Sicherungsdruck",
+      "Er regelt den Betriebsdruck zwischen Ein- und Abschaltdruck",
+      "Er regelt den Bremsdruck"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 22
+    },
+    "needs_review": false
+  },
+  {
+    "id": 65,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Aufgabe hat der Lufttrockner einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Der vom Kompressor geförderten Luft die Feuchtigkeit zu entziehen",
+      "Die Luft des Fahrerhauses zu trocknen",
+      "Die angesaugte Luft des Motors zu trocknen, um die Leistung zu steigern",
+      "Die vom Turbolader komprimierte Luft zu trocknen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 23
+    },
+    "needs_review": false
+  },
+  {
+    "id": 66,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was ist ein \"Tristopzylinder\" bei einer Druckluftbremsanlage?",
+    "answers_de": [
+      "Ein Bremszylinder mit drei Zuleitungen",
+      "Eine Kombination aus Kolben- und Membranbremszylinder",
+      "Ein Bremszylinder mit drei Kolbenstangen",
+      "Eine Kombination aus Membran- und Federspeicherzylinder"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 23
+    },
+    "needs_review": false
+  },
+  {
+    "id": 67,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche der folgenden Bremsanlagen funktioniert ohne nennenswerten Verschleiß?",
+    "answers_de": [
+      "Hydraulische Strömungsbremse (Retarder)",
+      "Feststellbremse",
+      "Fahrtwindbremse",
+      "Motorkolbenbremse"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 24
+    },
+    "needs_review": false
+  },
+  {
+    "id": 68,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welchen Vorteil hat ein elektronisch geregeltes Bremssystem gegenüber einer\nDruckluftbremse ohne EBS?",
+    "answers_de": [
+      "Es darf damit schneller gefahren werden",
+      "Der Kraftstoffverbrauch wird geringer",
+      "Die Ansprechzeit der Druckluftbremsanlage ist wesentlich kürzer",
+      "Nach Ausfall eines Druckluftbremskreises wirkt die Bremse immer noch auf alle Räder"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 24
+    },
+    "needs_review": false
+  },
+  {
+    "id": 70,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welchen Zweck haben Verlangsameranlagen?",
+    "answers_de": [
+      "Sie entlasten und schonen die Betriebsbremsanlage",
+      "Sie verhindern das Überhitzen der Reifen",
+      "Sie verringern den Kraftstoffverbrauch",
+      "Mit ihnen kann man bei Ausfall der Betriebsbremsanlage das Fahrzeug zum Stillstand\nbringen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 25
+    },
+    "needs_review": false
+  },
+  {
+    "id": 71,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Woran erkennen Sie nach dem Starten des Fahrzeugmotors, dass die Druckluftbremsanlage\nden Betriebsdruck erreicht hat?",
+    "answers_de": [
+      "Die Kontrolllampen erlöschen, der Warnsummer verstummt",
+      "Das Manometer zeigt zumindest den Abschaltdruck an",
+      "Das Motorwagenbremsventil lässt sich nicht mehr ganz durchdrücken",
+      "Es lässt sich ein Gang einlegen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 25
+    },
+    "needs_review": false
+  },
+  {
+    "id": 72,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Während der Fahrt leuchtet die ABS-Kontrollleuchte auf. Wie verhalten Sie sich?",
+    "answers_de": [
+      "Haltemöglichkeit aufsuchen, Motor abstellen und nochmals starten; falls die\nKontrollleuchte immer noch leuchtet, Werkstätte aufsuchen",
+      "Anhalten; die Kontrollleuchte signalisiert, dass nur noch ein Kreis der pneumatischen\nBremsanlage funktioniert",
+      "Sofort Anhalten; jede Weiterfahrt ist verboten",
+      "Weiterfahren; es wird nur zwischendurch angezeigt, dass das ABS noch in Ordnung ist"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 26
+    },
+    "needs_review": false
+  },
+  {
+    "id": 73,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wodurch kann es zum Überhitzen der Radbremsen kommen?",
+    "answers_de": [
+      "Durch oftmaliges Betätigen der Motorstaubremse",
+      "Durch ständiges Bremsen mit der Betriebsbremsanlage beim Bergabfahren",
+      "Durch Einsetzen der Verlangsameranlagen",
+      "Durch sehr hohe Temperaturen des Straßenbelages"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 26
+    },
+    "needs_review": false
+  },
+  {
+    "id": 74,
+    "ziffer": "1b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Können Sie die Wirkung der Motorstaubremse abstufen?",
+    "answers_de": [
+      "Ja, über den Druckregler",
+      "Ja, durch die Fußkraft",
+      "Ja, über den Handbremshebel",
+      "Ja, über die Wahl des Getriebeganges"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 27
+    },
+    "needs_review": false
+  },
+  {
+    "id": 91,
+    "ziffer": "1c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie fahren bergauf. Die Anzeige des Drehzahlmessers wandert aus dem grünen Bereich in\nden roten. Was müssen Sie tun?",
+    "answers_de": [
+      "Das Schaltgetriebe in den Leerlauf schalten und das Fahrzeug rollen lassen",
+      "Auf den nächstniedrigeren Getriebegang zurückschalten",
+      "Sofort anhalten und den Motor abstellen",
+      "Auf einen höheren Getriebegang schalten"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 27
+    },
+    "needs_review": false
+  },
+  {
+    "id": 92,
+    "ziffer": "1c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wodurch lässt sich Kraftstoff einsparen?",
+    "answers_de": [
+      "Durch frühes Hochschalten",
+      "Durch Laufenlassen des Motors vor geschlossenen Bahnschranken",
+      "Durch Laufenlassen des Motors beim kurzfristigen Be- und Entladen des Fahrzeuges",
+      "Durch häufiges Fahren im oberen Drehzahlbereich des Motors"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 28
+    },
+    "needs_review": false
+  },
+  {
+    "id": 93,
+    "ziffer": "1c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was führt zu einer Verminderung des Kraftstoffverbrauches?",
+    "answers_de": [
+      "Fahren mit zu geringem Luftdruck in den Reifen",
+      "Fahren mit hoher Motordrehzahl",
+      "Fahren im \"roten\" Bereich des Drehzahlmessers",
+      "Fahren im \"grünen\" Bereich des Drehzahlmessers"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 28
+    },
+    "needs_review": false
+  },
+  {
+    "id": 94,
+    "ziffer": "1c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wo finden Sie Angaben über den optimalen Drehzahlbereich Ihres Fahrzeuges?",
+    "answers_de": [
+      "Am Ausdruck aus dem digitalen Kontrollgerät",
+      "Auf einem Aufkleber an der rechten Fahrzeugseite",
+      "In der Betriebsanleitung des Fahrzeuges",
+      "In der Zulassungsbescheinigung des Fahrzeuges"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 29
+    },
+    "needs_review": false
+  },
+  {
+    "id": 95,
+    "ziffer": "1c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wozu dient der grüne Bereich des Drehzahlmessers des Motors?",
+    "answers_de": [
+      "Er zeigt den Drehzahlbereich des Motors mit dem geringsten spezifischen\nKraftstoffverbrauch unter Volllast und den Drehzahlbereich des Motors mit großem\nDrehmoment an",
+      "Er zeigt den Drehzahlbereich des Motors mit dem niedrigsten Drehmoment an",
+      "Er zeigt den Drehzahlbereich des Motors mit dem höchsten Kraftstoffverbrauch an",
+      "Er zeigt den Drehzahlbereich des Motors mit dem höchsten Verschleiß an"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 29
+    },
+    "needs_review": false
+  },
+  {
+    "id": 96,
+    "ziffer": "1c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie fahren im Ortsgebiet hinter anderen Fahrzeugen. Wie groß sollte ein angemessener\nSicherheitsabstand mindestens sein?",
+    "answers_de": [
+      "2 Sekunden",
+      "1 Sekunde",
+      "50 m",
+      "Eine Fahrzeuglänge"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 30
+    },
+    "needs_review": false
+  },
+  {
+    "id": 97,
+    "ziffer": "1c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie fahren mit einem 8 m langen Fahrzeug im Freiland. Vor Ihnen fährt ein\nSattelkraftfahrzeug. Welchen Mindestabstand müssen Sie einhalten, wenn Sie nicht\nüberholen wollen oder dürfen?",
+    "answers_de": [
+      "Höchstens den doppelten Anhalteweg",
+      "Den erforderlichen Sicherheitsabstand, jedoch höchstens 20 m",
+      "Den erforderlichen Sicherheitsabstand, jedoch mindestens 50 m",
+      "Den erforderlichen Sicherheitsabstand, jedoch höchstens eine Fahrzeuglänge"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 30
+    },
+    "needs_review": false
+  },
+  {
+    "id": 121,
+    "ziffer": "1d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welchen Sicherheitsabstand haben Sie als Lenker eines 8 m langen Fahrzeuges auf\nFreilandstraßen einzuhalten, wenn Sie hinter einem Fahrzeug mit größeren\nLängsabmessungen (z.B. Lkw oder Omnibus) fahren?",
+    "answers_de": [
+      "25 m",
+      "200 m",
+      "1 Sekunde - Abstand",
+      "50 m"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 31
+    },
+    "needs_review": false
+  },
+  {
+    "id": 122,
+    "ziffer": "1d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie fahren mit einem Nutzfahrzeug bei Schneefall auf einer Autobahn. Wie sollten Sie sich\nverhalten?",
+    "answers_de": [
+      "Ich achte auf einen ausreichenden Sicherheitsabstand zu den vor mir fahrenden\nFahrzeugen und achte im Verkehrsfunk auf Meldungen über den Straßenzustand auf\ndiesem Autobahnteilstück",
+      "Ich wechsle auf den linken Fahrstreifen und überhole alle Fahrzeuge, die vor mir langsam\nfahren",
+      "Ich muss sofort am Pannenstreifen anhalten und Schneeketten auf den Antriebsrädern\nmontieren",
+      "Ich muss sofort am Pannenstreifen anhalten und Schneeketten auf den Vorderrädern\nmontieren"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 31
+    },
+    "needs_review": false
+  },
+  {
+    "id": 123,
+    "ziffer": "1d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie lenken in einem Gegenverkehrsbereich einer Autobahn ein Nutzfahrzeug. Sie bemerken,\ndass der rechte vordere Reifen defekt geworden ist. Wie sollten Sie sich verhalten?",
+    "answers_de": [
+      "Ich schalte die Alarmblinkanlage ein, bremse ab und fahre in die nächste Pannenbucht",
+      "Ich halte auf dem ersten Fahrstreifen der Autobahn an",
+      "Ich fahre solang weiter, bis die Autobahnbaustelle endet. Danach halte ich am\nPannenstreifen an",
+      "Ich fahre solang weiter, bis die nächste Autobahnausfahrt kommt. Dort fahre ich von der\nAutobahn ab und wechsle dann den Reifen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 32
+    },
+    "needs_review": false
+  },
+  {
+    "id": 124,
+    "ziffer": "1d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie befahren mit einem Nutzfahrzeug ein schneebedecktes Gefälle. Das Gefälle ist gestreut\nund hat eine Neigung von 15 %. Benötigt das Nutzfahrzeug Schneeketten?",
+    "answers_de": [
+      "Nein",
+      "Ja, auf den Antriebsrädern und auf den gelenkten Vorderrädern",
+      "Ja, auf allen Rädern",
+      "Ja, aber nur auf den gelenkten Vorderrädern"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 32
+    },
+    "needs_review": false
+  },
+  {
+    "id": 125,
+    "ziffer": "1d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie befahren mit einem Nutzfahrzeug ein schneebedecktes Gefälle. Das Gefälle ist gestreut\nund hat eine Neigung von 15 %. Mit welchen Gefahren müssen Sie rechnen, wenn Sie\nversuchen, das Gefälle ohne Schneeketten zu bewältigen?",
+    "answers_de": [
+      "Das Fahrzeug könnte ins Rutschen kommen und nicht mehr lenkbar werden",
+      "Der Motor könnte überlastet werden",
+      "Die Bremsen könnten überhitzen",
+      "Das Schaltgetriebe könnte überlastet werden"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 33
+    },
+    "needs_review": false
+  },
+  {
+    "id": 126,
+    "ziffer": "1d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Tätigkeiten können beim Lenken eines Fahrzeuges stark ablenken?",
+    "answers_de": [
+      "Das Rauchen von Zigaretten, Essen von Speisen, Trinken",
+      "Die Bedienung eines Abstands-Tempomaten",
+      "Das Einschalten der Scheibenwischer",
+      "Das auf- oder abblenden des Fernlichts"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 33
+    },
+    "needs_review": false
+  },
+  {
+    "id": 151,
+    "ziffer": "1e",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie lenken einen LKW der Fahrzeugklasse N3. In welchem Bereich ist die Gefahr, durch \"Tote\nWinkel\" im Sichtbereich andere Verkehrsteilnehmer zu übersehen, besonders groß?",
+    "answers_de": [
+      "Unmittelbar vor der Windschutzscheibe, hinter und seitlich rechts neben dem Fahrzeug",
+      "Nur seitlich links neben dem Fahrzeug",
+      "Nur seitlich rechts neben dem Fahrzeug",
+      "Nur hinter dem Fahrzeug"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 34
+    },
+    "needs_review": false
+  },
+  {
+    "id": 152,
+    "ziffer": "1e",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Bei welchen Fahrmanövern müssen Sie beim Lenken eines LKW´s die von \"Toten Winkeln\" in\nden Sichtbereichen ausgehenden Gefahren besonders berücksichtigen?",
+    "answers_de": [
+      "Beim Einbiegen nach rechts, Rückwärtsfahren und Überholen",
+      "Beim Einbiegen nach links",
+      "Nur beim Einbiegen nach rechts",
+      "Nur beim Überholen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 34
+    },
+    "needs_review": false
+  },
+  {
+    "id": 171,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wovon hängt die Größe des Reibbeiwertes zwischen Ladung und Ladefläche grundsätzlich\nab?",
+    "answers_de": [
+      "Von der Gewichtskraft der Ladung",
+      "Von der Fahrgeschwindigkeit",
+      "Von der Rutschfestigkeit der Ladefläche und des Ladegutes",
+      "Von der Größe der Ladefläche"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 35
+    },
+    "needs_review": false
+  },
+  {
+    "id": 172,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welche Ladungen müssen am LKW gesichert werden?",
+    "answers_de": [
+      "Alle",
+      "Nur solche, die verrutschen können",
+      "Nur solche, die leicht sind",
+      "Nur solche, die schwer sind"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 35
+    },
+    "needs_review": false
+  },
+  {
+    "id": 174,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was sind Hilfsmittel für die kraftschlüssige Ladungssicherung?",
+    "answers_de": [
+      "Luftkissen",
+      "Paletten",
+      "Kantenschutzvorrichtungen",
+      "Anschlagleisten"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 36
+    },
+    "needs_review": false
+  },
+  {
+    "id": 175,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie wirkt sich eine niedrige Reibungszahl zwischen Ladefläche und Ladegut auf die\nLadungssicherung aus?",
+    "answers_de": [
+      "Je höher die Reibungszahl, desto höher die notwendige Sicherungskraft",
+      "Je geringer die Reibungszahl, desto höher die notwendige Sicherungskraft",
+      "Gar nicht. Die notwendige Sicherungskraft hängt nur vom Gewicht der Ladung ab",
+      "Gar nicht. Die notwendige Sicherungskraft hängt nur vom der Größe der Ladefläche ab"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 36
+    },
+    "needs_review": false
+  },
+  {
+    "id": 176,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Womit ist eine über einen Meter über das Fahrzeug hinausragende Ladung zu kennzeichnen?",
+    "answers_de": [
+      "Mit einem roten Tuch",
+      "Mit einer weißen Tafel (25 cm x 40 cm) mit rotem Rand",
+      "Mit einer rot-weiß gestreiften Tafel (25 cm x 25 cm)",
+      "Mit einer gelb-roten Drehleuchte"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 37
+    },
+    "needs_review": false
+  },
+  {
+    "id": 177,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie groß ist der Beschleunigungsbeiwert, der bei der Ladungssicherung im Straßenverkehr\nnach vorne mindestens zu berücksichtigen ist?",
+    "answers_de": [
+      "0,25",
+      "1,00",
+      "0,50",
+      "0,80"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 37
+    },
+    "needs_review": false
+  },
+  {
+    "id": 178,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie groß ist der Beschleunigungsbeiwert, der bei der Ladungssicherung im Straßenverkehr\nnach hinten mindestens zu berücksichtigen ist?",
+    "answers_de": [
+      "0,50",
+      "1,00",
+      "0,25",
+      "0,80"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 38
+    },
+    "needs_review": false
+  },
+  {
+    "id": 179,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie groß ist der Beschleunigungsbeiwert, der bei der Ladungssicherung im Straßenverkehr\nzur Seite mindestens zu berücksichtigen ist?",
+    "answers_de": [
+      "0,80",
+      "1,00",
+      "0,25",
+      "0,50"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 38
+    },
+    "needs_review": false
+  },
+  {
+    "id": 180,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welche der Angaben am Etikett eines Zurrgurtes sind für das Niederzurren von Bedeutung?",
+    "answers_de": [
+      "Die Vorspannkraft, die im Gurt für das Niederzurren genutzt werden kann (STF)",
+      "Die maximale Belastbarkeit des Zurrgurtes bei geradem Zug (LC)",
+      "Die Länge (L)",
+      "Das Erzeugerdatum"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 39
+    },
+    "needs_review": false
+  },
+  {
+    "id": 181,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was ist \"Formschluss\" bei der Ladungssicherung?",
+    "answers_de": [
+      "Verladen der Last mit Freilassen von Zwischenräumen",
+      "Bündiges, lückenloses Verladen des Ladeguts auf der Ladefläche oder z.B. Festsetzen der\nLadung an Aufbauteilen durch Direktzurren",
+      "Festsetzen der Ladung auf der Ladefläche durch Niederzurren",
+      "Festsetzen der Ladung auf der Ladefläche durch Gewichtskraft"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 39
+    },
+    "needs_review": false
+  },
+  {
+    "id": 182,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie können Sie eine Ladung, die Staub entwickeln kann, ordnungsgemäß sichern?",
+    "answers_de": [
+      "Durch Befördern auf einer offenen Ladefläche",
+      "Durch Befördern in einem geschlossenen Behälter oder in einem geschlossenen Aufbau",
+      "Mit einem Gitternetz",
+      "Durch anfeuchten mit Wasser"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 40
+    },
+    "needs_review": false
+  },
+  {
+    "id": 183,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was ist \"Kraftschluss\" bei der Ladungssicherung?",
+    "answers_de": [
+      "Lückenloses Verladen der Last",
+      "Festsetzen der Ladung an Aufbauteilen durch Direktzurren",
+      "Festsetzen der Ladung auf der Ladefläche durch Niederzurren",
+      "Verladen der Last mit Freilassen von Zwischenräumen"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 40
+    },
+    "needs_review": false
+  },
+  {
+    "id": 184,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was bedeutet die Angabe \"STF\" auf dem Herstellerschild eines Zurrgurtes?",
+    "answers_de": [
+      "Die Vorspannkraft, die im Gurt für das Niederzurren genutzt werden kann",
+      "Die maximale Belastbarkeit des Zurrgurtes bei geradem Zug",
+      "Die Handkraft des Anwenders",
+      "Die maximale Belastbarkeit des Zurrgurtes bei einem Zurrwinkel von 45 Grad"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 41
+    },
+    "needs_review": false
+  },
+  {
+    "id": 185,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was bedeutet die Angabe \"LC\" auf dem Herstellerschild eines Zurrgurtes?",
+    "answers_de": [
+      "Die Vorspannkraft, die im Gurt für das Niederzurren genutzt werden kann",
+      "Die maximale Belastbarkeit des Zurrgurtes bei geradem Zug",
+      "Die Handkraft des Anwenders",
+      "Die maximale Belastbarkeit des Zurrgurtes bei einem Zurrwinkel von 45 Grad"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 41
+    },
+    "needs_review": false
+  },
+  {
+    "id": 186,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Bei den Angaben auf dem Kennzeichnungsanhänger einer Zurrkette ist keine Angabe der\nSpannkraft STF vorhanden. Was bedeutet das für Sie?",
+    "answers_de": [
+      "Die Zurrkette darf nur für das Niederzurren verwendet werden",
+      "Die Zurrkette darf nicht für das Niederzurren verwendet werden",
+      "Die Zurrkette darf für jede Art der Ladungssicherung verwendet werden",
+      "Die Zurrkette darf nur für das Direktzurren verwendet werden"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 42
+    },
+    "needs_review": false
+  },
+  {
+    "id": 187,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Darf bei Rundholztransporten das Holz quer zur Fahrtrichtung geladen werden?",
+    "answers_de": [
+      "Ja, immer",
+      "Grundsätzlich nein! Außer es erfolgt die Landungssicherung mit einem geeigneten,\nengmaschigen Netz",
+      "Nur dann, wenn der Transport im Rahmen einer Wirtschaftsfuhre erfolgt",
+      "Nur dann, wenn der Transport im Rahmen der Land- und Forstwirtschaft erfolgt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 42
+    },
+    "needs_review": false
+  },
+  {
+    "id": 188,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie viel muss das Gewicht auf der bzw. den Antriebsachsen Ihres LKW´s betragen?",
+    "answers_de": [
+      "Mindestens 25 % des Eigengewichts",
+      "Mindestens 25 % des höchsten zulässigen Gesamtgewichts",
+      "Mindestens 25 % des tatsächlichen Gesamtgewichts",
+      "Höchstens 25 % des höchsten zulässigen Gesamtgewichts"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 43
+    },
+    "needs_review": false
+  },
+  {
+    "id": 189,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wo greift die Gewichtskraft an der Ladung an?",
+    "answers_de": [
+      "Im Schwerpunkt",
+      "Gleichmäßig entlang ihrer Auflagefläche",
+      "Am höchsten Punkt",
+      "Am niedrigsten Punkt"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 43
+    },
+    "needs_review": false
+  },
+  {
+    "id": 190,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie kann Ladung kraftschlüssig gesichert werden?",
+    "answers_de": [
+      "Durch die Verwendung von Spannlatten",
+      "Durch Diagonalzurren",
+      "Durch Anstellen der Ladung an die Stirn- bzw. Seitenwand",
+      "Durch Niederzurren"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 44
+    },
+    "needs_review": false
+  },
+  {
+    "id": 191,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Eine Ladung soll durch Niederzurren gesichert werden. Welche Angabe am Etikett des\nZurrgurtes ist bei der Berechnung der Anzahl der erforderlichen Zurrgurte zu berücksichtigen?",
+    "answers_de": [
+      "Die maximale Vorspannkraft STF",
+      "Die maximale Zurrkraft LC",
+      "Die maximale Handkraft SHF",
+      "Die maximale Dehnung des Gurtbandes"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 44
+    },
+    "needs_review": false
+  },
+  {
+    "id": 192,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Eine Ladung soll durch Direktzurren gesichert werden. Welche Angabe am Etikett des\nZurrgurtes ist bei der Berechnung der Anzahl der erforderlichen Zurrgurte zu berücksichtigen?",
+    "answers_de": [
+      "Der Zurrwinkel \"Alpha\"",
+      "Die maximale Vorspannkraft STF",
+      "Die maximale Handkraft SHF",
+      "Die maximale Zurrkraft LC"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 45
+    },
+    "needs_review": false
+  },
+  {
+    "id": 193,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welchen Einfluss hat der Zurrwinkel \"Alpha\" auf die wirksame Vorspannkraft beim\nNiederzurren?",
+    "answers_de": [
+      "Je flacher der Zurrwinkel Alpha ist, um so kleiner ist die wirksame Vorspannkraft",
+      "Je flacher der Zurrwinkel Alpha ist, um so größer ist die wirksame Vorspannkraft",
+      "Der Zurrwinkel Alpha hat keinen Einfluss auf die wirksame Vorspannkraft",
+      "Je flacher der Zurrwinkel Alpha ist, um so kleiner ist die wirksame maximale Handkraft SHF"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 45
+    },
+    "needs_review": false
+  },
+  {
+    "id": 194,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie transportieren Rundholz. Wie bzw. womit müssen Sie Ihre Ladung sichern?",
+    "answers_de": [
+      "Mit Staupolstern und Euro-Paletten",
+      "In Fahrtrichtung mit Rungen und zur Seite mit rutschhemmenden Unterlagen",
+      "Durch Diagonalzurren mit Zurrseilen und Spannlatten",
+      "Durch Niederzurren mit Spanngurten, Zurrketten oder Zurrseilen (die Verwendung von\nRungen ist ratsam)"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 46
+    },
+    "needs_review": false
+  },
+  {
+    "id": 195,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was bedeutet die Angabe STF = 300 daN auf dem Etikett eines Zurrgurtes?",
+    "answers_de": [
+      "Die maximale Vorspannkraft der Ratsche beträgt 300 daN",
+      "Die maximale Kraft im Gurtband beträgt 300 daN",
+      "Der Ratschenhebel darf maximal mit 300 kg betätigt werden",
+      "Dass nur Ladegüter bis zu einem Gewicht von 300 kg gesichert werden dürfen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 46
+    },
+    "needs_review": false
+  },
+  {
+    "id": 197,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Mit welcher Buchstabenfolge wird die maximale Vorspannkraft der Ratsche auf dem Etikett\neines Zurrgurtes gekennzeichnet?",
+    "answers_de": [
+      "FMAX",
+      "LC",
+      "SHF",
+      "STF"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 47
+    },
+    "needs_review": false
+  },
+  {
+    "id": 198,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie wollen einen LKW mit einem höchsten zulässigen Gesamtgewicht von 10 t beladen.\nDieser LKW hat Zurrpunkte, die nach EN 12640 zertifiziert sind. Welche höchste zulässige\nBelastung der Zurrpunkte ist dann garantiert?",
+    "answers_de": [
+      "Höchstens 500 daN",
+      "1.000 daN",
+      "Auf jeden Fall zumindest 2.000 daN",
+      "Auf jeden Fall zumindest 3.500 daN"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 47
+    },
+    "needs_review": false
+  },
+  {
+    "id": 199,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie wollen einen LKW mit einem höchsten zulässigen Gesamtgewicht von 6 t beladen. Dieser\nLKW hat Zurrpunkte, die nach EN 12640 zertifiziert sind. Welche höchste zulässige Belastung\nder Zurrpunkte ist dann garantiert?",
+    "answers_de": [
+      "800 daN",
+      "1.000 daN",
+      "Auf jeden Fall zumindest 2.000 daN",
+      "Auf jeden Fall zumindest 3.500 daN"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 48
+    },
+    "needs_review": false
+  },
+  {
+    "id": 200,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welche Ladungen sind mit einer Plane abzudecken?",
+    "answers_de": [
+      "Schüttgut, wie z.B. Sand oder Erdreich, wenn es abgeweht werden kann",
+      "Stückgut, das in Kofferaufbauten befördert wird",
+      "Rundholz",
+      "Betonteile"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 48
+    },
+    "needs_review": false
+  },
+  {
+    "id": 201,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was bedeutet die Angabe \"SHF\" auf dem Herstellerschild eines Zurrgurtes?",
+    "answers_de": [
+      "Die Vorspannkraft, die im Gurt für das Niederzurren genutzt werden kann",
+      "Die maximale Belastbarkeit des Zurrgurtes bei geradem Zug",
+      "Die Handkraft des Anwenders",
+      "Die maximale Belastbarkeit des Zurrgurtes bei einem Zurrwinkel von 45 Grad"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 49
+    },
+    "needs_review": false
+  },
+  {
+    "id": 202,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie wollen einen LKW mit einem höchsten zulässigen Gesamtgewicht von 18 t beladen.\nDieser LKW hat Zurrpunkte, die nach EN 12640 zertifiziert sind. Welche höchste zulässige\nBelastung der Zurrpunkte ist dann garantiert?",
+    "answers_de": [
+      "800 daN",
+      "1.000 daN",
+      "Auf jeden Fall zumindest 2.000 daN",
+      "Auf jeden Fall zumindest 3.500 daN"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 49
+    },
+    "needs_review": false
+  },
+  {
+    "id": 203,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welche Kräfte können während der Fahrt auf die Ladung nach vorne wirken?",
+    "answers_de": [
+      "Die Beschleunigungskraft beim Bremsen und eine zusätzliche Gewichtskraft beim\nBergabfahren",
+      "Die Fliehkraft beim Kurvenfahren",
+      "Die Beschleunigungskraft beim Beschleunigen",
+      "Die Fliehkraft bei schnellen Ausweichmanövern"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 50
+    },
+    "needs_review": false
+  },
+  {
+    "id": 204,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welche Kräfte können während der Fahrt auf die Ladung seitlich wirken?",
+    "answers_de": [
+      "Die Bremskraft beim Bremsen",
+      "Eine zusätzliche Gewichtskraft beim Bergabfahren",
+      "Die Beschleunigungskraft beim Beschleunigen",
+      "Die Fliehkraft beim Kurvenfahren und schnellen Ausweichmanövern"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 50
+    },
+    "needs_review": false
+  },
+  {
+    "id": 205,
+    "ziffer": "1f",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welche Kräfte können während der Fahrt auf die Ladung nach hinten wirken?",
+    "answers_de": [
+      "Die Bremskraft beim Bremsen",
+      "Eine zusätzliche Kraft beim Bergauffahren und die Beschleunigungskraft beim\nBeschleunigen",
+      "Die Fliehkraft beim Kurvenfahren",
+      "Die Fliehkraft bei schnellen Ausweichmanövern"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 51
+    },
+    "needs_review": false
+  },
+  {
+    "id": 281,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Daten werden auf der Fahrerkarte gespeichert?",
+    "answers_de": [
+      "Daten zu den gefahrenen Fahrzeugen sowie Fahreraktivitäten",
+      "Daten zum Kraftstoffverbrauch",
+      "Daten zur Motordrehzahl",
+      "Daten zur Ausnutzung der Motorleistung"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 64
+    },
+    "needs_review": false
+  },
+  {
+    "id": 282,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "In welchen Fällen müssen Sie einen Ausdruck aus dem digitalen Kontrollgerät anfertigen?",
+    "answers_de": [
+      "Immer nach einem Verkehrsunfall",
+      "Auf Verlangen eines Kontrollorgans sowie bei einem Defekt der Fahrerkarte",
+      "Immer nachdem eine Fahrt mit dem \"Out\"-Modus erfolgte",
+      "Immer nachdem eine Fahrt mit einem Fährschiff erfolgte"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 65
+    },
+    "needs_review": false
+  },
+  {
+    "id": 283,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "In welchem Zeitraum müssen die Daten von der Fahrerkarte ausgelesen und im\nUnternehmen gespeichert werden?",
+    "answers_de": [
+      "Auf jeden Fall am Ende der täglichen Ruhezeit",
+      "Spätestens nach 28 Tagen, an denen Tätigkeiten aufgezeichnet wurden",
+      "Spätestens nach 90 Tagen, an denen Tätigkeiten aufgezeichnet wurden",
+      "Auf jeden Fall spätestens nach 56 Kalendertagen"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 65
+    },
+    "needs_review": false
+  },
+  {
+    "id": 284,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "In welcher Weise können Sie nach einem Verkehrsunfall die im digitalen Kontrollgerät\ngesicherten Daten zur Beweissicherung heranziehen?",
+    "answers_de": [
+      "Durch Eingabe des Unfallzeitpunkts in das Menü des Kontrollgerätes",
+      "Durch Download von der Fahrerkarte innerhalb der nächsten 24 Lenkstunden",
+      "Durch einen handschriftlichen Vermerk auf einem Ausdruck",
+      "Durch Download aus dem Massenspeicher innerhalb der nächsten 24 Lenkstunden"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 66
+    },
+    "needs_review": false
+  },
+  {
+    "id": 285,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang werden die detaillierten Geschwindigkeitsdaten im Massenspeicher des\nKontrollgerätes gespeichert?",
+    "answers_de": [
+      "24 Lenkstunden",
+      "28 Tage",
+      "90 Tage",
+      "1 Jahr"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 66
+    },
+    "needs_review": false
+  },
+  {
+    "id": 286,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie nehmen ein Fahrzeug mit digitalem Kontrollgerät in Betrieb. Dabei wird die Uhrzeit mit\ndem Zusatz \"UTC\" angezeigt. Was bedeutet \"UTC\"?",
+    "answers_de": [
+      "Es wird in einer ortsunabhängigen Zeitzone (\"Weltzeit\") aufgezeichnet",
+      "Das Kontrollgerät läuft in einem unkoordinierten Modus",
+      "Das Kontrollgerät muss sofort neu kalibriert werden",
+      "Die Daten müssen sofort aus dem Datenspeicher des Kontrollgerätes ausgelesen werden"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 67
+    },
+    "needs_review": false
+  },
+  {
+    "id": 287,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Ortszeit in Österreich entspricht an einem Dezembertag 9:30 Uhr UTC-Zeit?",
+    "answers_de": [
+      "10:00 Uhr",
+      "11:30 Uhr",
+      "8:30 Uhr",
+      "10:30 Uhr"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 67
+    },
+    "needs_review": false
+  },
+  {
+    "id": 288,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang ist eine Fahrerkarte ab dem Ausstellungszeitpunkt gültig?",
+    "answers_de": [
+      "5 Jahre",
+      "1 Jahr",
+      "10 Jahre",
+      "15 Jahre"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 68
+    },
+    "needs_review": false
+  },
+  {
+    "id": 289,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie wollen ein Fahrzeug mit digitalem Kontrollgerät lenken. Wie sollten Sie sich vor\nFahrtbeginn verhalten, wenn Ihre Fahrerkarte defekt geworden oder verloren gegangen ist?",
+    "answers_de": [
+      "Ich fertige einen Ausdruck aus dem Kontrollgerät an. Dieser Ausdruck ist mit meinem\nNamen und der Nummer des Führerscheins oder Nummer der Fahrerkarte sowie meiner\nUnterschrift zu versehen. Die jeweils anfallenden Tätigkeiten, die keine Lenktätigkeiten\nsind, vermerke ich",
+      "Ich führe handschriftliche Aufzeichnungen über die Dauer der Lenkzeiten",
+      "Ich fahre als Ersatz mit der gesteckten Unternehmenskarte",
+      "Ich fahre als Ersatz mit der gesteckten Fahrerkarte eines Kollegen, der sich gerade im\nUrlaub befindet"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 68
+    },
+    "needs_review": false
+  },
+  {
+    "id": 290,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie wollen ein Fahrzeug mit digitalem Kontrollgerät lenken. Ihre Fahrerkarte ist defekt\ngeworden oder verloren gegangen. Wie lang dürfen Sie ohne Karte fahren?",
+    "answers_de": [
+      "Höchstens 15 Tage",
+      "Höchstens 28 Tage",
+      "Höchstens 7 Tage",
+      "Gar nicht"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 69
+    },
+    "needs_review": false
+  },
+  {
+    "id": 291,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie sind im \"Mehrfahrerbetrieb\" als Beifahrer im Fahrzeug unterwegs. In welchem\nKartenschacht des digitalen Kontrollgerätes muss sich Ihre Fahrerkarte befinden?",
+    "answers_de": [
+      "In keinem, da keine Fahrerkarte gesteckt werden muss, wenn ich nicht selbst lenke",
+      "Im Kartenschacht 1",
+      "Im Kartenschacht 1 oder 2",
+      "Im Kartenschacht 2"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 69
+    },
+    "needs_review": false
+  },
+  {
+    "id": 292,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was bedeutet der Begriff \"Tägliche Ruhezeit\"?",
+    "answers_de": [
+      "Das ist der tägliche Zeitraum, in dem eine Lenkerin oder ein Lenker frei über ihre bzw. seine\nZeit verfügen kann und der eine „regelmäßige tägliche Ruhezeit“ oder eine „reduzierte\ntägliche Ruhezeit“ umfasst",
+      "Das ist die Pause, die nach 6 Stunden ununterbrochener Arbeitszeit zu halten ist",
+      "Das ist die Lenkpause, die nach 4,5 Stunden Lenkzeit gesetzlich zu halten ist",
+      "Das ist die Pause, die nach 12 Stunden ununterbrochener Arbeitszeit zu halten ist"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 70
+    },
+    "needs_review": false
+  },
+  {
+    "id": 293,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Die österreichische Ortszeit beträgt 11:00 Uhr. Welche UTC-Zeit entspricht an einem\nSommertag der österreichischen Ortszeit?",
+    "answers_de": [
+      "13:00 Uhr",
+      "10:00 Uhr",
+      "12:00 Uhr",
+      "9:00 Uhr"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 70
+    },
+    "needs_review": false
+  },
+  {
+    "id": 294,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie lenken ein Fahrzeug mit digitalem Kontrollgerät. Welche Einstellungen müssen Sie\nvornehmen, wenn Sie einen Grenzübertritt durchführen?",
+    "answers_de": [
+      "Ich muss das Ländersymbol umstellen, wenn das Kontrollgerät diese Umstellung nicht\nautomatisch vornimmt",
+      "Ich muss die UTC-Zeit umstellen",
+      "Ich muss das Tätigkeitssymbol umstellen",
+      "Ich muss das Kontrollgerät in den \"Out\"-Modus umstellen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 71
+    },
+    "needs_review": false
+  },
+  {
+    "id": 295,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Tätigkeiten fallen unter den Begriff \"Bereitschaftszeit\"?",
+    "answers_de": [
+      "Wenn ich auf Anweisungen für die Aufnahme oder Wiederaufnahme der Weiterfahrt oder\nzur Ausführung anderer Arbeiten warte. Dabei darf ich den Arbeitsplatz verlassen. Diese\nZeiten und ihre voraussichtliche Dauer müssen mir vorab bekannt sein",
+      "Nur solche, bei denen ich das Fahrzeug belade",
+      "Wenn ich am Fahrzeug einen Radwechsel vornehme",
+      "Nur solche, bei denen ich das Fahrzeug entlade"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 71
+    },
+    "needs_review": false
+  },
+  {
+    "id": 296,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was müssen Sie tun, wenn Sie nach einer täglichen Ruhezeit Ihre Fahrerkarte wieder in das\ndigitale Kontrollgerät stecken?",
+    "answers_de": [
+      "Ich trage die Aktivitäten seit der letzten Entnahme der Karte im Gerät nach",
+      "Ich stelle die Ortszeit auf die aktuelle UTC-Zeit um",
+      "Ich drucke einen Ereignisausdruck aus und trage meine Ruhezeit handschriftlich darauf ein",
+      "Ich muss das Ländersymbol überprüfen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 72
+    },
+    "needs_review": false
+  },
+  {
+    "id": 297,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Tätigkeiten fallen unter den Begriff \"Andere Arbeiten\" (Beispiele)?",
+    "answers_de": [
+      "Wenn ich für das Lenken eines Fahrzeuges zur Verfügung stehe, dieses aber nicht selbst\nlenke und auch sonst keine Arbeiten verrichte",
+      "Wenn ich bei Mehrfahrerbetrieb im fahrenden Fahrzeug als 2. Person mitfahre",
+      "Wenn ich am Fahrzeug eine Abfahrtskontrolle durchführe oder es be- oder entlade oder\nbeim Be- oder Entladen Wartezeiten habe, deren Ende nicht vorab bekannt ist oder\nFrachtpapiere ausfülle",
+      "Wenn ich das Fahrzeug als Lenkerin oder Lenker zu einem anderen Betriebsstandort\nüberstelle"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 72
+    },
+    "needs_review": false
+  },
+  {
+    "id": 298,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie machen im Mehrfahrerbetrieb einen Fahrerwechsel. Wie müssen Sie sich in Bezug auf das\ndigitale Kontrollgerät verhalten?",
+    "answers_de": [
+      "Ich wechsle nur den Sitzplatz, die Fahrerkarten werden nicht umgesteckt",
+      "Die Fahrerkarte des jeweiligen Lenkers muss im Kartenschacht 1 stecken, jene des\nBeifahrers im Kartenschacht 2",
+      "Die Fahrerkarte des Beifahrers wird nicht gesteckt, sondern nur mitgeführt",
+      "Die Fahrerkarte des jeweiligen Lenkers muss im Kartenschacht 2 stecken, jene des\nBeifahrers im Kartenschacht 1"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 73
+    },
+    "needs_review": false
+  },
+  {
+    "id": 299,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie verhalten Sie sich im kombinierten Verkehr, wenn Sie Teile der Fahrt auf einer Fähre\noder auf einem Zug verbringen?",
+    "answers_de": [
+      "Ich stelle das digitale Kontrollgerät auf die Menüeinstellung \"Zug-Fähre\"",
+      "Ich entnehme meine Fahrerkarte und stelle meine Aktivität auf Lenkzeit",
+      "Ich stecke meine Fahrerkarte in den Kartenschacht 2 und stelle die Aktivität auf Arbeitszeit",
+      "Ich stelle das digitale Kontrollgerät auf die Menüeinstellung \"OUT\""
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 73
+    },
+    "needs_review": false
+  },
+  {
+    "id": 300,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was bedeutet der Begriff \"Wochenlenkzeit\"?",
+    "answers_de": [
+      "Das ist die Gesamtlenkzeit innerhalb einer Woche. Die Woche ist der Zeitraum von Montag\n00:00 Uhr bis Sonntag 24:00 Uhr",
+      "Das ist die Gesamtlenkzeit in einem beliebigen Zeitraum von insgesamt 168 Stunden",
+      "Das ist die gesamte Anwesenheitszeit im Fahrerhaus innerhalb einer Woche",
+      "Das ist die gesamte Anwesenheitszeit in der Firma innerhalb einer Woche"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 74
+    },
+    "needs_review": false
+  },
+  {
+    "id": 301,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was müssen Sie am digitalen Kontrollgerät beachten, wenn Sie nach 4 Stunden und 30\nMinuten Lenkzeit eine Pause einlegen?",
+    "answers_de": [
+      "Ich muss gleich nach dem Abstellen des Fahrzeuges meine Aktivität auf das Symbol\n\"Ruhezeit\" umstellen",
+      "Ich muss gleich nach dem Abstellen des Fahrzeuges meine Aktivität auf das Symbol\n\"Andere Arbeitszeit\" umstellen",
+      "Ich muss gleich nach dem Abstellen des Fahrzeuges meine Aktivität auf das Symbol\n\"Bereitschaftszeit\" umstellen",
+      "Ich muss gleich nach dem Abstellen des Fahrzeuges meine Fahrerkarte aus dem Gerät\nentnehmen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 74
+    },
+    "needs_review": false
+  },
+  {
+    "id": 302,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie lenken ein Fahrzeug auf einer Autobahn. Sie planen, in den nächsten 15 Minuten einen\nRastplatz anzufahren, weil eine Lenkpause fällig ist. Plötzlich müssen Sie wegen eines\nVerkehrsunfalles anhalten. Wie gehen Sie weiter vor?",
+    "answers_de": [
+      "Ich lenke das Fahrzeug auf den Pannenstreifen, sichere ihn ab und halte die Lenkpause\ndort. Andernfalls würde ich die zulässigen Lenkzeiten überschreiten",
+      "Ich warte ab, bis die Weiterfahrt möglich ist, und steuere danach für das Halten der\nLenkpause den nächstgelegenen Rastplatz an. Dort muss ich sofort einen manuellen\nAusdruck aus dem Kontrollgerät anfertigen und den Grund dieser Lenkzeitüberschreitung\ndokumentieren",
+      "Ich nutze die nächstmögliche Betriebsabfahrt der Straßenmeisterei und halte die\nLenkpause dort. Andernfalls würde ich die zulässigen Lenkzeiten überschreiten",
+      "Ich lenke in die Rettungsgasse, sichere das Fahrzeug ab und halte die Lenkpause dort.\nAndernfalls würde ich die zulässigen Lenkzeiten überschreiten"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 75
+    },
+    "needs_review": false
+  },
+  {
+    "id": 303,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie wollen ein Fahrzeug mit digitalem Kontrollgerät lenken. Ihre Fahrerkarte ist defekt\ngeworden oder verloren gegangen. Wie lang dürfen Sie ohne Karte fahren?",
+    "answers_de": [
+      "Gar nicht",
+      "Höchstens 28 Tage",
+      "Höchstens 7 Tage",
+      "Höchstens 15 Tage"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 75
+    },
+    "needs_review": false
+  },
+  {
+    "id": 304,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie benutzen mit Ihrem Fahrzeug ein Fährschiff oder die \"Rollende Landstraße\". Unter\nwelchen Bedingungen gilt die dort verbrachte Zeit als tägliche Ruhezeit?",
+    "answers_de": [
+      "Wenn eine Schlafkabine oder eine Koje oder ein Liegewagen zur Verfügung steht",
+      "Wenn der Waggon lärmarm zertifiziert ist",
+      "Wenn das Fährschiff klimatisiert ist",
+      "Wenn der Waggon klimatisiert ist"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 76
+    },
+    "needs_review": false
+  },
+  {
+    "id": 305,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "In welchem Staat muss ein EU-Bürger seine Fahrerkarte beantragen?",
+    "answers_de": [
+      "In jedem beliebigen EU-Mitgliedstaat",
+      "In dem EU-Mitgliedstaat, in dem er seinen Wohnsitz hat",
+      "In dem EU-Mitgliedstaat, in dem er geboren wurde",
+      "In dem EU-Mitgliedstaat, in dem der Firmensitz liegt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 76
+    },
+    "needs_review": false
+  },
+  {
+    "id": 306,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie arbeiten für verschiedene Arbeitgeber. Wie viele gültige Fahrerkarten dürfen Sie besitzen?",
+    "answers_de": [
+      "Für jeden Arbeitgeber eine eigene",
+      "Höchstens fünf",
+      "Höchstens eine",
+      "Für jeden EU-Staat, in dem ich fahre, eine eigene"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 77
+    },
+    "needs_review": false
+  },
+  {
+    "id": 307,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wo ist in Österreich der Antrag für die Fahrerkarte zu stellen?",
+    "answers_de": [
+      "Bei der Landesregierung, die für meinen Wohnsitz zuständig ist",
+      "Beim Dienstgeber",
+      "Bei der Bezirksverwaltungsbehörde, die für meinen Wohnsitz zuständig ist",
+      "Bei den Autofahrerclubs ARBÖ oder ÖAMTC"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 77
+    },
+    "needs_review": false
+  },
+  {
+    "id": 308,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie lenken ein Fahrzeug 4,5 Stunden lang. Kann die notwendige Lenkpause von 45 Minuten\nauch geteilt werden?",
+    "answers_de": [
+      "Ja. Teil 1 muss mindestens 15 Minuten, Teil 2 mindestens 30 Minuten lang dauern",
+      "Ja. Jede beliebige Aufteilung ist zulässig, solang nach 4,5 Stunden Lenkzeit 45 Minuten\nLenkpause gehalten werden",
+      "Nein",
+      "Ja. Wenn Teil 1 mindestens 25 Minuten gedauert hat, genügen für Teil 2 20 Minuten"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 78
+    },
+    "needs_review": false
+  },
+  {
+    "id": 309,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ihre Fahrerkarte ist durch Zeitablauf ungültig geworden. Wie lang danach müssen Sie diese\nFahrerkarte noch mitführen?",
+    "answers_de": [
+      "Gar nicht. Sie kann sofort vernichtet werden",
+      "Mindestens 56 Tage nach Ablauf der Gültigkeit",
+      "Noch die laufende Woche und dann weitere 15 Kalendertage",
+      "Noch die laufende Woche und dann weitere 7 Kalendertage"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 78
+    },
+    "needs_review": false
+  },
+  {
+    "id": 310,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Im Zuge einer Verkehrskontrolle wird aufgrund der Aufzeichnung am Schaublatt des\nanalogen Kontrollgerätes festgestellt, dass Sie mit 95 km/h unterwegs waren. Kann das zu\neiner Bestrafung führen?",
+    "answers_de": [
+      "Nein, weil der Ort der Geschwindigkeitsüberschreitung nicht festgestellt werden kann",
+      "Ja, auf jeden Fall",
+      "Ja, wenn die Geschwindigkeitsüberschreitung weniger als 2 Stunden vor der Kontrolle\nerfolgt ist",
+      "Ja, aber nur, wenn der Strafbehörde der genaue Ort der Geschwindigkeitsüberschreitung\nbekannt ist"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 79
+    },
+    "needs_review": false
+  },
+  {
+    "id": 311,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Nach welcher durchgehenden Lenkzeit müssen Sie die Fahrt spätestens unterbrechen?",
+    "answers_de": [
+      "Nach 9 Stunden",
+      "Nach 4,5 Stunden",
+      "Nach 2 Stunden",
+      "Nach 3 Stunden"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 79
+    },
+    "needs_review": false
+  },
+  {
+    "id": 312,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Unter welchen Voraussetzungen dürfen Sie eine tägliche oder reduzierte wöchentliche\nRuhezeit im Fahrzeug verbringen?",
+    "answers_de": [
+      "Wenn eine geeignete Schlafmöglichkeit (Schlafkabine) zur Verfügung steht und das\nFahrzeug stillsteht",
+      "Nur wenn das Fahrzeug mit Klimaanlage ausgestattet ist",
+      "Wenn kein Hotelzimmer in einem Umkreis von 10 km gefunden werden kann",
+      "Nur wenn das Fahrzeug mit Standheizung ausgestattet ist"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 80
+    },
+    "needs_review": false
+  },
+  {
+    "id": 313,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ihr Fahrzeug hat ein analoges EG-Kontrollgerät. Darf das EG-Kontrollgerät während der\nEinsatzzeit des Fahrzeuges geöffnet werden?",
+    "answers_de": [
+      "Ja, während der Mittagspause",
+      "Ja, bei jeder Lenkpause",
+      "Ja, bei einem Fahrerwechsel, einer Kontrolle, einem Grenzübertritt oder einem\nFahrzeugwechsel",
+      "Nein, nie"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 80
+    },
+    "needs_review": false
+  },
+  {
+    "id": 314,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was bedeutet der Begriff \"Wöchentliche Ruhezeit\"?",
+    "answers_de": [
+      "Das ist der wöchentliche Zeitraum, in dem ein Fahrer frei über seine Zeit verfügen kann.\nDiese kann eine regelmäßige wöchentliche Ruhezeit oder eine reduzierte wöchentliche\nRuhezeit umfassen",
+      "Die Summe der in einer Kalenderwoche gehaltenen täglichen Ruhezeiten",
+      "Eine immer am Sonntag zu haltende Ruhezeit",
+      "Eine Ruhezeit, die immer in die Zeit des Wochenendfahrverbotes fällt"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 81
+    },
+    "needs_review": false
+  },
+  {
+    "id": 315,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wer ist für die korrekte Bedienung des digitalen Kontrollgerätes verantwortlich?",
+    "answers_de": [
+      "Der Fahrzeughersteller",
+      "Der Empfänger der transportierten Fracht",
+      "Der Auftraggeber der Fahrt",
+      "Der Fahrer und der Arbeitgeber"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 81
+    },
+    "needs_review": false
+  },
+  {
+    "id": 317,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie lenken ein Fahrzeug mit digitalem Kontrollgerät. Am Display des Kontrollgerätes blinkt\ndie Meldung \"Geschwindigkeit zu hoch\". Wie sollten Sie sich verhalten?",
+    "answers_de": [
+      "Ich suche sofort die nächste Werkstatt auf",
+      "Ich fahre langsamer und quittiere die Meldung durch Drücken der Taste \"OK\" am\nKontrollgerät",
+      "Ich muss auf dem Tagesausdruck dieses Ereignis durch meine Unterschrift quittieren",
+      "Ich muss die Firmenleitung innerhalb von 48 Stunden von dem Ereignis verständigen"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 82
+    },
+    "needs_review": false
+  },
+  {
+    "id": 318,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang darf die Lenkzeit zwischen zwei Ruhezeiten höchstens dauern?",
+    "answers_de": [
+      "Im Normalfall insgesamt 9 Stunden, zweimal in der Kalenderwoche insgesamt 10 Stunden",
+      "Dreimal in der Kalenderwoche insgesamt 11 Stunden",
+      "Im Normalfall insgesamt 11 Stunden",
+      "Im Normalfall insgesamt 14 Stunden"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 83
+    },
+    "needs_review": false
+  },
+  {
+    "id": 319,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie oft darf die tägliche Lenkzeit während einer Woche auf 10 Stunden ausgedehnt werden?",
+    "answers_de": [
+      "1 mal",
+      "2 mal",
+      "3 mal",
+      "4 mal"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 83
+    },
+    "needs_review": false
+  },
+  {
+    "id": 320,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie lenken ein Fahrzeug, das mit einem \"intelligenten\" digitalen Kontrollgerät ausgerüstet ist.\nWie können Sie im Regelfall den Nachweis über die Einhaltung der wöchentlichen Ruhezeit\nerbringen?",
+    "answers_de": [
+      "Durch Nachtragen beim ersten Stecken der Fahrerkarte nach der Ruhezeit",
+      "Durch das EU-Formblatt zur Bescheinigung lenkfreier Tage",
+      "Durch schriftliche Aufzeichnungen in einem Tagebuch",
+      "Durch eine formlose schriftliche Bestätigung der Geschäftsführung"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 84
+    },
+    "needs_review": false
+  },
+  {
+    "id": 321,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie viele Stunden darf die wöchentliche Lenkzeit grundsätzlich höchstens dauern?",
+    "answers_de": [
+      "60 Stunden",
+      "38 Stunden",
+      "40 Stunden",
+      "56 Stunden"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 84
+    },
+    "needs_review": false
+  },
+  {
+    "id": 322,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was bedeutet der Begriff \"Lenkpause\"?",
+    "answers_de": [
+      "Die Zeit, in der keine Lenk- oder andere Arbeitstätigkeit ausgeführt werden darf",
+      "Die Arbeitszeit, die im Zeitraum eines Tages anfällt, ausgenommen die Lenktätigkeiten",
+      "Die Zeit, in der keine Lenktätigkeit ausgeführt werden darf. Andere Tätigkeiten sind erlaubt",
+      "Die Zeit, in der keine Aufzeichnungen am Schaublatt oder auf der Fahrerkarte erfolgen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 85
+    },
+    "needs_review": false
+  },
+  {
+    "id": 323,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Nach wie vielen Stunden ununterbrochener Lenkzeit muss spätestens eine Lenkpause\neingelegt werden?",
+    "answers_de": [
+      "3 Stunden",
+      "4,5 Stunden",
+      "5 Stunden",
+      "5,5 Stunden"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 85
+    },
+    "needs_review": false
+  },
+  {
+    "id": 324,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie lenken einen LKW  ununterbrochen 4,5 Stunden lang. Wie lang muss Ihre Lenkpause dann\nmindestens dauern?",
+    "answers_de": [
+      "45 Minuten",
+      "60 Minuten",
+      "90 Minuten",
+      "120 Minuten"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 86
+    },
+    "needs_review": false
+  },
+  {
+    "id": 325,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie dehnen die tägliche Lenkzeit auf 10 Stunden aus. Wie viele Lenkpausen müssen Sie dann\nhalten?",
+    "answers_de": [
+      "Eine genügt",
+      "Mindestens zwei",
+      "Mindestens drei",
+      "Mindestens vier"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 86
+    },
+    "needs_review": false
+  },
+  {
+    "id": 326,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Unter welcher Voraussetzung dürfen Sie mit Fahrzeugen mit digitalem Kontrollgerät ohne\nFahrerkarte fahren?",
+    "answers_de": [
+      "Wenn ich meine Fahrerkarte verloren habe",
+      "Wenn ich meine Fahrerkarte gerade an einen Kollegen verborgt habe",
+      "Wenn ich meine Fahrerkarte zwar beantragt, sie aber noch nicht erhalten habe",
+      "Wenn mein Fahrzeug unbeladen ist"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 87
+    },
+    "needs_review": false
+  },
+  {
+    "id": 327,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Welche Standortdaten zeichnet das Kontrollgerät Smart Tacho 2 (GEN 2 V 2)  automatisch\nauf?",
+    "answers_de": [
+      "Die Geodaten zu Beginn und am Ende der täglichen Arbeitszeit bzw. nach jeweils drei\nStunden Lenkzeit, bei jeder Be- oder Entladung des Fahrzeuges, bei jeder Überschreitung\neiner Grenze zu einem Mitgliedsstaat der EU",
+      "Den Standort nach jeweils viereinhalb Stunden Lenkzeit",
+      "Den vollständigen Fahrtverlauf",
+      "Den Standort einer Lenkpause"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 87
+    },
+    "needs_review": false
+  },
+  {
+    "id": 328,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang werden detaillierte Geschwindigkeitsdaten im Massenspeicher des Kontrollgerätes\ngespeichert?",
+    "answers_de": [
+      "24 Lenkstunden",
+      "365 Tage",
+      "24 Stunden",
+      "28 Tage"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 88
+    },
+    "needs_review": false
+  },
+  {
+    "id": 329,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang muss eine regelmäßige wöchentliche Ruhezeit mindestens dauern?",
+    "answers_de": [
+      "24 Stunden",
+      "36 Stunden",
+      "45 Stunden",
+      "48 Stunden"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 88
+    },
+    "needs_review": false
+  },
+  {
+    "id": 330,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang muss eine verkürzte (reduzierte) wöchentliche Ruhezeit mindestens dauern?",
+    "answers_de": [
+      "24 Stunden",
+      "30 Stunden",
+      "35 Stunden",
+      "40 Stunden"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 89
+    },
+    "needs_review": false
+  },
+  {
+    "id": 331,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "In welchem Fall müssen Sie an einem Tag eine dritte Lenkpause machen?",
+    "answers_de": [
+      "Bei Vorliegen außergewöhnlicher Umstände nach der Halteplatzregel, wenn ich die\nmaximale tägliche Lenkzeit zum Erreichen meines Wohnstandortes oder meines\nFirmenstandortes um zwei weitere Stunden verlängere, um dort eine regelmäßige\nwöchentliche Ruhezeit zu halten",
+      "Nach der Halteplatzregel, wenn ich die maximale tägliche Lenkzeit zum Erreichen meines\nWohnstandortes oder meines Firmenstandortes um eine weitere Stunde verlängere, um\ndort eine regelmäßige wöchentliche Ruhezeit zu halten",
+      "Wenn ich nach 11 Stunden Lenkzeit zum Erreichen meines Wohnstandortes oder meines\nFirmenstandortes die Lenkzeit um eine weitere Stunde verlängere, um dort eine\nregelmäßige wöchentliche Ruhezeit zu halten",
+      "Wenn ich nach 12 Stunden Lenkzeit zum Erreichen meines Wohnstandortes oder meines\nFirmenstandortes die Lenkzeit um eine zwei weitere Stunden verlängere, um dort eine\nregelmäßige wöchentliche Ruhezeit zu halten"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 89
+    },
+    "needs_review": false
+  },
+  {
+    "id": 332,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie müssen wegen der Halteplatzregel an einem Tag eine dritte Lenkpause halten. Wie lang\nmuss diese Lenkpause mindestens dauern?",
+    "answers_de": [
+      "15 Minuten",
+      "25 Minuten",
+      "30 Minuten",
+      "60 Minuten"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 90
+    },
+    "needs_review": false
+  },
+  {
+    "id": 333,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie sind unmittelbar vor dem Beginn einer reduzierten wöchentlichen Ruhezeit. Unter\nwelchen Umständen dürfen Sie dann die täglich zulässige Lenkzeit von 10 Stunden um eine\nStunde ausdehnen?",
+    "answers_de": [
+      "Wenn unvorhersehbare Umstände eintreten (z. B. widrige Witterungsbedingungen,\nplötzlich auftretende Verkehrsstaus)",
+      "Das darf der Fahrer nach eigenem Ermessen entscheiden",
+      "Das darf der Firmeninhaber nach eigenem Ermessen anordnen",
+      "Das darf der Disponent nach eigenem Ermessen anordnen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 90
+    },
+    "needs_review": false
+  },
+  {
+    "id": 334,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie sind unmittelbar vor dem Beginn einer regelmäßigen wöchentlichen Ruhezeit. Unter\nwelchen Umständen dürfen Sie dann die täglich zulässige Lenkzeit von 10 Stunden um zwei\nStunden ausdehnen?",
+    "answers_de": [
+      "Wenn unvorhersehbare Umstände eintreten (z. B. widrige Witterungsbedingungen,\nplötzlich auftretende Verkehrsstaus)",
+      "Das darf der Fahrer nach eigenem Ermessen entscheiden",
+      "Das darf der Firmeninhaber nach eigenem Ermessen anordnen",
+      "Das darf der Disponent nach eigenem Ermessen anordnen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 91
+    },
+    "needs_review": false
+  },
+  {
+    "id": 335,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie haben die täglich zulässige Lenkzeit von 10 Stunden wegen eines unvorhersehbaren\nEreignisses verlängert. Was müssen Sie dann beim Erreichen ihres Fahrtziels beachten?",
+    "answers_de": [
+      "Ich muss auf jeden Fall die Fahrerkarte aus dem Kontrollgerät entnehmen",
+      "Ich muss einen Ausdruck aus dem Kontrollgerät erstellen. Auf diesem Ausdruck bzw. dem\nSchaublatt muss ich den Grund für die Überschreitung der täglich zulässigen Lenkzeit\nvermerken",
+      "Ich muss auf jeden Fall das Schaublatt im Kontrollgerät belassen",
+      "Ich muss die Firmenleitung sofort von dem Ereignis verständigen"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 91
+    },
+    "needs_review": false
+  },
+  {
+    "id": 336,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie sind zu Ihrem Wohnort oder zur Firmenniederlassung im Heimatland unterwegs. Wegen\neines unvorhersehbaren Ereignisses haben Sie die zulässige tägliche Lenkzeit überschritten.\nWie lang darf in diesem Fall die wöchentliche Lenkzeit höchstens dauern?",
+    "answers_de": [
+      "38 Stunden",
+      "40 Stunden",
+      "58 Stunden",
+      "60 Stunden"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 92
+    },
+    "needs_review": false
+  },
+  {
+    "id": 337,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie haben die täglich zulässige Lenkzeit von 10 Stunden wegen eines unvorhersehbaren\nEreignisses verlängert. Müssen Sie diese Verlängerung danach wieder ausgleichen?",
+    "answers_de": [
+      "Nein",
+      "Ja, durch eine gleichwertige Ruhezeit. Diese muss spätestens zum Ende des dritten Monats,\ndas auf die Verlängerung folgt, genommen werden",
+      "Ja, durch eine gleichwertige Ruhezeit. Diese muss spätestens mit der nächstfolgenden\nRuhezeit genommen werden",
+      "Ja, durch eine gleichwertige Ruhezeit. Diese muss spätestens zum Ende der dritten Woche,\ndie auf die Woche folgt, in der die Verlängerung erfolgte, genommen werden"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 92
+    },
+    "needs_review": false
+  },
+  {
+    "id": 338,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wann muss eine regelmäßige wöchentliche Ruhezeit begonnen werden?",
+    "answers_de": [
+      "Spätestens am Ende von sechs 24-Stunden Zeiträumen nach der letzten wöchentlichen\nRuhezeit",
+      "Spätestens am Ende von fünf 24-Stunden Zeiträumen nach der letzten wöchentlichen\nRuhezeit",
+      "Spätestens am Ende von acht 24-Stunden Zeiträumen nach der letzten wöchentlichen\nRuhezeit",
+      "Spätestens am Ende von 14 24-Stunden Zeiträumen nach der letzten wöchentlichen\nRuhezeit"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 93
+    },
+    "needs_review": false
+  },
+  {
+    "id": 339,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie haben eine verkürzte (reduzierte) wöchentliche Ruhezeit im Inland genommen. Müssen\nSie diese danach ausgleichen?",
+    "answers_de": [
+      "Nein",
+      "Ja. Der Ausgleich muss spätestens am Ende der dritten Woche, die auf die Verkürzung folgt,\nerfolgen. Dieser Ausgleich muss an eine Ruhezeit mit zumindest 24 Stunden Dauer\nangehängt werden",
+      "Ja. Der Ausgleich muss spätestens am Ende der dritten Woche, die auf die Verkürzung folgt,\nerfolgen. Dieser Ausgleich muss an eine Ruhezeit mit zumindest 11 Stunden angehängt\nwerden",
+      "Ja. Der Ausgleich muss spätestens am Ende der dritten Woche, die auf die Verkürzung folgt,\nerfolgen. Dieser Ausgleich muss an eine Ruhezeit mit zumindest 9 Stunden angehängt\nwerden"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 93
+    },
+    "needs_review": false
+  },
+  {
+    "id": 340,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Darf eine wöchentliche Ruhezeit unterbrochen werden?",
+    "answers_de": [
+      "Nein",
+      "Ja, bis zu zwei Mal, wenn diese Unterbrechungen insgesamt nicht länger als eine Stunde\ndauern und im Zuge einer Eisenbahn- oder Fährfahrt erfolgen",
+      "Ja, wenn diese Unterbrechung insgesamt nicht länger als acht Stunden dauert",
+      "Ja, wenn diese Unterbrechung insgesamt nicht länger als vier Stunden dauert"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 94
+    },
+    "needs_review": false
+  },
+  {
+    "id": 341,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie halten eine regelmäßige wöchentliche Ruhezeit. Dürfen Sie diese in der Fahrerkabine\nverbringen?",
+    "answers_de": [
+      "Nein",
+      "Ja, immer",
+      "Ja, wenn das Fahrzeug auf einem gesicherten Parkplatz steht",
+      "Ja, wenn das Fahrzeug eine Heiz- und Kühlmöglichkeit hat"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 94
+    },
+    "needs_review": false
+  },
+  {
+    "id": 342,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie halten eine regelmäßige wöchentliche Ruhezeit. Wo dürfen Sie diese verbringen?",
+    "answers_de": [
+      "In der Fahrerkabine",
+      "In einer geeigneten Unterkunft. Deren Kosten trägt der Arbeitgeber",
+      "In einer geeigneten Unterkunft. Deren Kosten trägt der Dienstnehmer",
+      "In einer geeigneten Unterkunft. Deren Kosten trägt das Arbeitsmarktservice"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 95
+    },
+    "needs_review": false
+  },
+  {
+    "id": 344,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Standortdaten zeichnet das \"intelligente\" Kontrollgerät Smart Tacho 1 (GEN 1 V2)\nautomatisch auf?",
+    "answers_de": [
+      "Die Geodaten zu Beginn und am Ende der täglichen Arbeitszeit bzw. nach jeweils drei\nStunden Lenkzeit (diese Aufzeichnungen ersetzen jedoch nicht die erforderliche\nLändereingabe)",
+      "Den Standort nach jeweils viereinhalb Stunden Lenkzeit",
+      "Den vollständigen Fahrtverlauf",
+      "Den Standort einer Lenkpause"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 95
+    },
+    "needs_review": false
+  },
+  {
+    "id": 345,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Vorschriften gelten für die Rückkehr zum Wohnort des Fahrers oder zum\nFirmenstandort?",
+    "answers_de": [
+      "Fahrer müssen spätestens nach vier Wochen die Möglichkeit bekommen, zum Wohnort\noder Firmenstandort für eine regelmäßige Ruhezeit von mindestens 45 Stunden\nzurückkehren",
+      "Fahrer müssen spätestens nach sechs Wochen die Möglichkeit bekommen, zum Wohnort\noder Firmenstandort für eine Ruhezeit zurückkehren",
+      "Fahrer müssen spätestens nach acht Wochen die Möglichkeit bekommen, zum Wohnort\noder Firmenstandort für eine Ruhezeit von mindestens 11 Stunden zurückkehren",
+      "Fahrer müssen spätestens nach vier Wochen die Möglichkeit bekommen, zum Wohnort\noder Firmenstandort für eine Ruhezeit von mindestens 9 Stunden zurückkehren"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 96
+    },
+    "needs_review": false
+  },
+  {
+    "id": 346,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Ihr LKW ist mit einem Kontrollgerät Smart Tacho 2 (GEn2 V2) ausgestattet. Wie ist dann bei\neinem Be- oder Entladevorgang vorzugehen?",
+    "answers_de": [
+      "Ich muss diesen Vorgang im Kontrollgerät durch Auswahl des entsprechenden Symbols\n(\"laden\" oder \"entladen\" oder \"laden/entladen\") erfassen",
+      "Ich muss diesen Vorgang in einem eigenen Formblatt aufzeichnen",
+      "Ich muss diesen Vorgang nur dann in einem eigenen Formblatt aufzeichnen, wenn er länger\nals 15 Minuten dauert",
+      "Ich muss diesen Vorgang im Kontrollgerät durch Auswahl des entsprechenden Symbols\n\"Andere Arbeiten\" erfassen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 96
+    },
+    "needs_review": false
+  },
+  {
+    "id": 349,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wann liegt im Bezug auf die wöchentliche Ruhezeit grenzüberschreitender Verkehr vor?",
+    "answers_de": [
+      "Der Fahrer beginnt nur eine von zwei aufeinander folgenden reduzierten wöchentlichen\nRuhezeiten außerhalb des Staates, in dem der Standort des Unternehmens oder sein\nWohnsitzes liegt",
+      "Der Fahrer beginnt zwei aufeinander folgende reduzierte wöchentliche Ruhezeiten\naußerhalb des Staates, in dem der Standort des Unternehmens oder sein Wohnsitzes liegt",
+      "Der Fahrer beginnt drei aufeinander folgende reduzierte wöchentliche Ruhezeiten\naußerhalb des Staates, in dem der Standort des Unternehmens oder sein Wohnsitzes liegt",
+      "Der Fahrer beginnt keine aufeinander folgende reduzierte wöchentliche Ruhezeiten\naußerhalb des Staates, in dem der Standort des Unternehmens oder sein Wohnsitzes liegt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 98
+    },
+    "needs_review": false
+  },
+  {
+    "id": 350,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie haben zwei aufeinander folgende reduzierte (verkürzte) wöchentliche Ruhezeiten im\nAusland verbracht. Was gilt dann für den notwendigen Zeitausgleich?",
+    "answers_de": [
+      "Der Fahrer muss vor dem Beginn des Zeitausgleichs und der anschließenden regelmäßigen\nwöchentlichen Ruhezeit zum Standort des Unternehmens oder an seinen Wohnort\nzurückkehren",
+      "Der Fahrer muss erst nach dem Beginn des Zeitausgleichs und der anschließenden\nregelmäßigen wöchentlichen Ruhezeit zum Standort des Unternehmens oder an seinen\nWohnort zurückkehren",
+      "Der Fahrer muss erst spätestens nach vier Wochen zum Standort des Unternehmens oder\nan seinen Wohnort zurückkehren",
+      "Der Fahrer muss erst spätestens nach acht Wochen zum Standort des Unternehmens oder\nan seinen Wohnort zurückkehren"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 98
+    },
+    "needs_review": false
+  },
+  {
+    "id": 351,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie sind im Zweifahrerbetrieb unterwegs. Was gilt für die 45-minütige Lenkpause?",
+    "answers_de": [
+      "Der Beifahrer darf die Lenkpause auch im fahrenden Fahrzeug verbringen, wenn er den\nFahrer in dieser Zeit nicht unterstützt",
+      "Während einer Lenkpause muss das Fahrzeug auf jeden Fall stehen",
+      "Der Fahrer darf die Lenkpause auch im fahrenden Fahrzeug verbringen, wenn er in dieser\nZeit vom Beifahrer unterstützt wird",
+      "Für den Beifahrer gilt jeder Zeitraum als Lenkpause, in der er das Fahrzeug nicht selbst lenkt"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 99
+    },
+    "needs_review": false
+  },
+  {
+    "id": 352,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang muss die regelmäßige tägliche Ruhezeit mindestens dauern?",
+    "answers_de": [
+      "8 Stunden innerhalb von 30 Stunden bei Zweifahrerbesetzung",
+      "8 Stunden innerhalb von 24 Stunden bei Einfahrerbesetzung",
+      "11 Stunden innerhalb von 24 Stunden bei Einfahrerbesetzung",
+      "12 Stunden innerhalb von 48 Stunden bei Zweifahrerbesetzung"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 99
+    },
+    "needs_review": false
+  },
+  {
+    "id": 353,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lang muss die reduzierte tägliche Ruhezeit mindestens dauern?",
+    "answers_de": [
+      "8 Stunden",
+      "9 Stunden",
+      "10 Stunden",
+      "11 Stunden"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 100
+    },
+    "needs_review": false
+  },
+  {
+    "id": 354,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie oft pro Woche darf die tägliche Ruhezeit auf 9 Stunden verkürzt werden?",
+    "answers_de": [
+      "Ein mal",
+      "Zwei mal",
+      "Drei mal",
+      "Vier Mal"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 100
+    },
+    "needs_review": false
+  },
+  {
+    "id": 355,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie darf die tägliche Ruhezeit grundsätzlich geteilt werden?",
+    "answers_de": [
+      "Auf 3 und 9 Stunden",
+      "Auf 8 und 4 Stunden",
+      "Auf 7 und 5 Stunden",
+      "Auf 6 und 6 stunden"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 101
+    },
+    "needs_review": false
+  },
+  {
+    "id": 371,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "In welchem Feld eines CMR-Frachtbriefes finden Sie den Ort, an dem Sie das Frachtgut\nabholen müssen?",
+    "answers_de": [
+      "Im \"Absender\"",
+      "Im Feld \"Empfänger\"",
+      "Im Feld \"Auslieferungsort des Gutes\"",
+      "Im Feld \"Ort und Tag der Übernahme des Gutes\""
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 101
+    },
+    "needs_review": false
+  },
+  {
+    "id": 372,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "In welchem Feld eines CMR-Frachtbriefes finden Sie das Datum, an dem Sie das Frachtgut\nabholen müssen?",
+    "answers_de": [
+      "Im Feld \"Absender\"",
+      "Im Feld \"Empfänger\"",
+      "Im Feld \"Auslieferungsort des Gutes\"",
+      "Im Feld \"Ort und Tag der Übernahme des Gutes\""
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 102
+    },
+    "needs_review": false
+  },
+  {
+    "id": 373,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "In welchem Feld eines CMR-Frachtbriefes finden Sie den Ort, an dem Sie das Frachtgut\nabliefern müssen?",
+    "answers_de": [
+      "Im Feld \"Absender\"",
+      "Im Feld \"Empfänger\"",
+      "Im Feld \"Auslieferungsort des Gutes\"",
+      "Im Feld \"Ort und Tag der Übernahme des Gutes\""
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 102
+    },
+    "needs_review": false
+  },
+  {
+    "id": 374,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "In welchem Feld eines CMR-Frachtbriefes finden Sie Anweisungen zum Transport des\nFrachtgutes, die Sie beachten müssen?",
+    "answers_de": [
+      "Im Feld \"Absender\"",
+      "Im Feld \"Empfänger\"",
+      "Im Feld \"Anweisungen des Absenders\"",
+      "Im Feld \"Vorbehalte und Anmerkungen der Frachtführer\""
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 103
+    },
+    "needs_review": false
+  },
+  {
+    "id": 375,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "In welchem Feld eines CMR-Frachtbriefes finden Sie Angaben darüber, welche Dokumente\nden Transport des Frachtgutes begleiten?",
+    "answers_de": [
+      "Im Feld \"Absender\"",
+      "Im Feld \"Empfänger\"",
+      "Im Feld \"Anweisungen des Absenders\"",
+      "Im Feld \"Beigefügte Dokumente\""
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 103
+    },
+    "needs_review": false
+  },
+  {
+    "id": 376,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "In welchem Feld eines CMR-Frachtbriefes finden Sie Angaben darüber, wie schwer das\nFrachtgut ist?",
+    "answers_de": [
+      "Im Feld \"Kennzeichen und Nummern\"",
+      "Im Feld \"Art der Verpackung\"",
+      "Im Feld \"Bruttogewicht in kg\"",
+      "Im Feld \"Anzahl der Packstücke\""
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 104
+    },
+    "needs_review": false
+  },
+  {
+    "id": 377,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "In welchem Feld eines CMR-Frachtbriefes finden Sie Angaben zu Datum und Uhrzeit, an dem\nSie das Frachtgut abliefern müssen?",
+    "answers_de": [
+      "Im Feld \"Absender\"",
+      "Im Feld \"Empfänger\"",
+      "Im Feld \"Besondere Vereinbarungen\"",
+      "Im Feld \"Ort und Tag der Übernahme des Gutes\""
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 104
+    },
+    "needs_review": false
+  },
+  {
+    "id": 378,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Warum ist es wichtig, dass der Absender des Frachtgutes im Feld \"22 - Unterschrift und\nStempel des Absenders\" den CMR-Frachtbrief unterschreibt und abstempelt?",
+    "answers_de": [
+      "Weil er damit für die Richtigkeit der Angaben im CMR-Frachtbrief haftet",
+      "Weil er damit das volle Transportrisiko übernimmt",
+      "Weil er damit die Versicherungsprämien übernimmt",
+      "Weil er damit Mautgebühren übernimmt"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 105
+    },
+    "needs_review": false
+  },
+  {
+    "id": 379,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie lenken einen LKW. Welche Gutachten und Prüfberichte über technische\nFahrzeugüberprüfungen müssen Sie mitführen?",
+    "answers_de": [
+      "Das letzte Gutachten der wiederkehrenden Begutachtung (\"Pickerlüberprüfung\") und wenn\ngegebenenfalls vorhanden, den letzten Prüfbericht über eine technische\nUnterwegskontrolle",
+      "Das letzte Gutachten über die Funktion der GO-Box",
+      "Das letzte Gutachten über die Funktion der Klimaanlage im Fahrerhaus",
+      "Das letzte Gutachten über die Dichtheit der Plane bzw. des Kofferaufbaus"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 105
+    },
+    "needs_review": false
+  },
+  {
+    "id": 380,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Ihr LKW ist mit einer GO-Box zur Entrichtung der Maut ausgerüstet. Müssen Sie die zum LKW\ngehörende Fahrzeugdeklaration der ASFINAG mitführen?",
+    "answers_de": [
+      "Nein",
+      "Ja, auf jeden Fall",
+      "Ja, wenn der LKW mit einem Motor der Abgasklasse EURO 4 oder höher angetrieben wird",
+      "Ja, wenn der LKW mit einem Motor der Abgasklasse EURO 1, 2 oder 3 angetrieben wird"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 106
+    },
+    "needs_review": false
+  },
+  {
+    "id": 381,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie wollen in Ihrem LKW eine GO-Box zur Mauteinhebung anbringen. Was müssen Sie dabei\nbeachten?",
+    "answers_de": [
+      "Sie muss am Dach des Fahrerhauses angebracht werden",
+      "Sie muss an der Innenseite der Windschutzscheibe zwischen Lenkradmitte und\nFahrzeugmitte, mindestens 10 cm oberhalb des Scheibenwischers in Ruhestellung und\nmindestens 30 cm unterhalb der Windschutzscheibenoberkante angebracht sein. Genaue\nInformationen zur ordnungsgemäßen Anbringung der GO-Box finde ich in der ASFINAG-\nMautordnung",
+      "Sie muss an der Innenseite der Windschutzscheibe zwischen Fahrzeugmitte und\nBeifahrertüre angebracht werden",
+      "Sie muss an der Innenseite der Beifahrertüre angebracht werden"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 106
+    },
+    "needs_review": false
+  },
+  {
+    "id": 382,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Die GO-Box Ihres Fahrzeuges hat beim Durchfahren eines Mautportals vier Signaltöne\nabgegeben. Wie sollten Sie sich verhalten?",
+    "answers_de": [
+      "Ich suche innerhalb von 5 Stunden oder innerhalb einer Fahrtstrecke von 100 km eine\nVertriebsstelle auf, um die Maut nachzuzahlen",
+      "Ich stelle die Abgasklasse des LKW´s an der GO-Box neu ein",
+      "Ich habe 96 Stunden Zeit, um eine Vertriebsstelle zur Nachzahlung der Maut aufzusuchen",
+      "Ich habe vier Wochen Zeit, um eine Vertriebsstelle zur Nachzahlung der Maut aufzusuchen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 107
+    },
+    "needs_review": false
+  },
+  {
+    "id": 383,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was bedeutet es, wenn beim Durchfahren eines Mautportales kein Signalton der GO-Box\nerfolgt?",
+    "answers_de": [
+      "Das aufgebuchte Guthaben ist in Kürze verbraucht",
+      "Die Maut wurde nicht ordnungsgemäß entrichtet",
+      "Die Abgasklasse des LKW's ist richtig eingestellt",
+      "Die Abgasklasse des LKW's ist falsch eingestellt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 107
+    },
+    "needs_review": false
+  },
+  {
+    "id": 384,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Die GO-Box Ihres Fahrzeuges hat beim Durchfahren eines Mautportals keinen Signalton\nabgegeben. Wie sollten Sie sich verhalten?",
+    "answers_de": [
+      "Ich suche innerhalb von 5 Stunden oder innerhalb einer Fahrtstrecke von 100 km eine\nVertriebsstelle auf, um die Maut nachzuzahlen",
+      "Ich stelle die Abgasklasse des LKW's an der GO-Box neu ein",
+      "Ich habe 96 Stunden Zeit, um eine Vertriebsstelle zur Nachzahlung der Maut aufzusuchen",
+      "Ich habe vier Wochen Zeit, um eine Vertriebsstelle zur Nachzahlung der Maut aufzusuchen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 108
+    },
+    "needs_review": false
+  },
+  {
+    "id": 385,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie lenken einen LKW der Fahrzeugklasse N2 mit 2 Achsen und ziehen einen einachsigen\nAnhänger der Fahrzeugklasse O1. Was müssen Sie bei der Einstellung der GO-Box beachten?",
+    "answers_de": [
+      "Dass die Achsenzahl auf \"2\" eingestellt ist",
+      "Dass die Achsenzahl auf \"4\" eingestellt ist",
+      "Dass die Achsenzahl auf \"3\" eingestellt ist",
+      "Dass die Achsenzahl auf \"S\" eingestellt ist"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 108
+    },
+    "needs_review": false
+  },
+  {
+    "id": 386,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Warum ist es wichtig, dass der Frachtführer des Frachtgutes im Feld \"Unterschrift und\nStempel des Frachtführers\" den CMR-Frachtbrief unterschreibt und abstempelt?",
+    "answers_de": [
+      "Weil er damit für die Richtigkeit der Angaben im CMR-Frachtbrief haftet",
+      "Weil er damit das volle Transportrisiko übernimmt",
+      "Weil er damit dem Versender die Übernahme des Frachtgutes bestätigt",
+      "Weil er damit für die Richtigkeit der Gewichtsangaben haftet"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 109
+    },
+    "needs_review": false
+  },
+  {
+    "id": 387,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Warum ist es wichtig, dass der Empfänger des Frachtgutes im Feld \"Gut empfangen\" den\nCMR-Frachtbrief unterschreibt und abstempelt?",
+    "answers_de": [
+      "Weil er damit für die Richtigkeit der Angaben im CMR-Frachtbrief haftet",
+      "Weil er damit dem Frachtführer und dem Absender die ordnungsgemäße Übernahme des\nFrachtgutes bestätigt",
+      "Weil er damit Mautgebühren übernimmt",
+      "Weil er damit Strafgebühren wegen Verkehrsverstößen beim Transport übernimmt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 109
+    },
+    "needs_review": false
+  },
+  {
+    "id": 388,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie stellen Sie fest, ob die GO-Box im Fahrzeug funktionstüchtig ist?",
+    "answers_de": [
+      "Durch eine Statusabfrage bei der GO-Box vor und nach der Fahrt",
+      "Durch das Starten des Fahrzeugmotors",
+      "Durch einen Anruf bei der Hotline der ASFINAG vor der Fahrt",
+      "Durch Auslesen der GO-Box mit der ASFINAG-Fahrer-App"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 110
+    },
+    "needs_review": false
+  },
+  {
+    "id": 389,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wo soll die GO-Box auf der Windschutzscheibe des Fahrzeuges montiert werden, um eine\nkorrekte Mautentrichtung zu gewährleisten?",
+    "answers_de": [
+      "An der Innenseite der Windschutzscheibe zwischen Lenkradmitte und Fahrzeugmitte,\nmindestens 10 cm oberhalb des Scheibenwischers in Ruhestellung und mindestens 30 cm\nunterhalb der Windschutzscheibenoberkante. Genaue Informationen zur\nordnungsgemäßen Anbringung der GO-Box sind in der ASFINAG-Mautordnung zu finden",
+      "Immer genau in der Fahrzeugmitte",
+      "Nahe der Oberkante der Windschutzscheibe",
+      "So, dass sie von den in Ruhelage befindlichen Scheibenwischern völlig verdeckt wird"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 110
+    },
+    "needs_review": false
+  },
+  {
+    "id": 390,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Was ist gesetzlich zur ordnungsgemäßen Entrichtung der LKW-Maut vorgesehen?",
+    "answers_de": [
+      "Es muss im Fahrzeug eine GO-Box oder ein gleichwertiges Gerät installiert sein",
+      "Es muss eine Mautvignette mitgeführt werden",
+      "Es muss bei einem österreichischen Bankinstitut ein Dauerauftrag zur Abbuchung der Maut\neingerichtet sein",
+      "Es muss die ASFINAG-Fahrer-App vorgewiesen werden können"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 111
+    },
+    "needs_review": false
+  },
+  {
+    "id": 391,
+    "ziffer": "2b",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wann sollten Sie die Einstellung der Achsenzahl bei der GO-Box durchführen?",
+    "answers_de": [
+      "Unmittelbar vor Fahrtantritt",
+      "Am Ende einer Arbeitswoche",
+      "Am Beginn einer wöchentlichen Ruhezeit",
+      "Am Beginn einer täglichen Ruhezeit"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 111
+    },
+    "needs_review": false
+  },
+  {
+    "id": 451,
+    "ziffer": "3a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie müssen rückwärts aus einem Firmengelände ausfahren und haben keine ausreichende\nSicht auf den herannahenden Verkehr. Wie sollten Sie sich verhalten?",
+    "answers_de": [
+      "Ich lasse mich von einer geeigneten Person einweisen",
+      "Ich schiebe im Schritttempo zurück. Der von rechts kommende Verkehr muss warten",
+      "Ich verzichte auf das Einweisen, wenn beim Rückwärtsfahren die Alarmblinkanlage\neingeschaltet ist",
+      "Ich verzichte auf das Einweisen, wenn beim Rückwärtsfahren der Rückfahrwarner\neingeschaltet ist"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 119
+    },
+    "needs_review": false
+  },
+  {
+    "id": 452,
+    "ziffer": "3a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Während der Fahrt läutet Ihr Handy. Das Telefon ist nicht mit einer Freisprecheinrichtung\ngekoppelt. Wie verhalten Sie sich?",
+    "answers_de": [
+      "Ich telefoniere, halte aber das Gespräch so kurz wie möglich",
+      "Ich telefoniere, konzentriere mich aber noch mehr als sonst auf den Verkehr",
+      "Ich lasse das Handy läuten und rufe nach Beendigung der Fahrt zurück",
+      "Ich antworte während der Fahrt mit einer Kurznachricht"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 119
+    },
+    "needs_review": false
+  },
+  {
+    "id": 453,
+    "ziffer": "3a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welches Schuhwerk ist beim Lenken eines Fahrzeugs zu benutzen?",
+    "answers_de": [
+      "Fußumschließendes Schuhwerk (z.B. Sandalen mit Fersenriemen, Stiefel, Halbschuhe)",
+      "Pantoffeln",
+      "Genagelte Bergschuhe",
+      "Skischuhe"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 120
+    },
+    "needs_review": false
+  },
+  {
+    "id": 454,
+    "ziffer": "3a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie beschädigen beim Ausparken ein abgestelltes Fahrzeug. Der Lenker des anderen\nFahrzeuges ist nicht erreichbar. Müssen Sie diesen Unfall der nächsten Polizeidienststelle\nmelden?",
+    "answers_de": [
+      "Ja, aber nur, wenn es sich um ein Fahrzeug mit ausländischem Kennzeichen handelt",
+      "Ja, dieser Unfall ist zu melden",
+      "Nein, es genügt, einen Zettel mit meinem Namen am anderen Fahrzeug anzubringen",
+      "Nein, es genügt, diesen Unfall nur der Versicherung zu melden"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 120
+    },
+    "needs_review": false
+  },
+  {
+    "id": 455,
+    "ziffer": "3a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche sind die häufigsten Unfallursachen mit LKW bzw. OMNIBUSSEN im Straßenverkehr?",
+    "answers_de": [
+      "Nicht angepasste Geschwindigkeit sowie zu geringer Sicherheitsabstand",
+      "Zu hohe Aufmerksamkeit von Lenkerinnen und Lenkern",
+      "Gute Ausbildung von Lenkerinnen und Lenkern",
+      "Guter technischer Zustand der Fahrzeuge"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 121
+    },
+    "needs_review": false
+  },
+  {
+    "id": 456,
+    "ziffer": "3a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche sind die häufigsten Unfallursachen mit Beteiligung von Nutzfahrzeugen im\nStraßenverkehr?",
+    "answers_de": [
+      "Auffahrunfälle, Abkommen von der Fahrbahn, Zusammenstöße mit anderen Fahrzeugen",
+      "Zu geringe Fahrgeschwindigkeit",
+      "Zu hohe Aufmerksamkeit von Lenkerinnen und Lenkern",
+      "Guter technischer Zustand der Fahrzeuge"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 121
+    },
+    "needs_review": false
+  },
+  {
+    "id": 481,
+    "ziffer": "3b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Werden Fahrer und Unternehmer zur Verantwortung gezogen, wenn bei der Einreise nach\nGroßbritannien in ihrem Fahrzeug illegale Einwanderer entdeckt werden?",
+    "answers_de": [
+      "Ja, es ist in jedem Fall mit Strafverfahren vor den Behörden oder Gerichten zu rechnen",
+      "Nein, wenn der Fahrer glaubhaft behauptet, nichts gewusst zu haben",
+      "Es wird immer nur der Fahrer zur Verantwortung gezogen",
+      "Es wird immer nur das Unternehmen zur Verantwortung gezogen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 122
+    },
+    "needs_review": false
+  },
+  {
+    "id": 482,
+    "ziffer": "3b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was sollte bei der Ausreisekontrolle vom Festland (z. B. in Frankreich) in Richtung\nGroßbritannien vom Fahrer immer beantragt werden, um einer Schleusung illegaler\nEinwanderer vorzubeugen?",
+    "answers_de": [
+      "Eine behördliche Kontrolle des Laderaums mit Hilfe von Atemluft-Messgeräten",
+      "Es soll immer ein Spürhund angefordert werden",
+      "Eine behördliche Kontrolle des Laderaums mit Hilfe eines Scanners",
+      "Eine behördliche Kontrolle des Laderaums mit Hilfe von Wärmebild-Kameras"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 122
+    },
+    "needs_review": false
+  },
+  {
+    "id": 483,
+    "ziffer": "3b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ein Autostopper bittet Sie, mitgenommen zu werden. Wie sollten Sie sich verhalten, um einer\nSchleusung illegaler Einwanderer vorzubeugen?",
+    "answers_de": [
+      "Ich überzeuge mich, ob er für den Aufenthalt in Österreich ein gültiges Ausweisdokument\nmit sich führt und nehme ihn im Zweifelsfall nicht mit",
+      "Ich darf ihn auf jeden Fall mitnehmen, wenn er Gepäckstücke mit sich führt",
+      "Ich darf ihn auf jeden Fall mitnehmen, wenn er ausreichend deutsch spricht",
+      "Ich darf ihn auf jeden Fall mitnehmen, wenn er über ausreichende Geldmittel verfügt"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 123
+    },
+    "needs_review": false
+  },
+  {
+    "id": 484,
+    "ziffer": "3b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ein Autostopper bittet Sie, mitgenommen zu werden. Welche Dokumente sollten Sie sich von\nihm zeigen lassen, damit Sie der Schleusung illegaler Einwanderer vorbeugen?",
+    "answers_de": [
+      "Einen Reisepass oder Personalausweis eines EU- oder EWR-Staates oder eine\nösterreichische Aufenthaltskarte oder einen österreichischen Identitätsausweis",
+      "Einen Reisepass irgend eines Staates",
+      "Einen internationalen Führerschein",
+      "Einen nationalen Führerschein"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 123
+    },
+    "needs_review": false
+  },
+  {
+    "id": 485,
+    "ziffer": "3b",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie führen bei einer Tankstelle einen Tankvorgang durch. Wie sollten Sie sich dabei\nverhalten, um der Schleusung illegaler Einwanderer vorzubeugen?",
+    "answers_de": [
+      "Ich lasse den Motor laufen, schließe aber die Türe des Fahrerhauses",
+      "Ich schließe die Fahrzeugtüren bzw. Behälter und Ausrüstungskisten ab und kontrolliere vor\nder Weiterfahrt, ob sich jemand in Hohlräumen des Fahrzeuges versteckt hat",
+      "Solang ich das Fahrzeug im Blick habe, kann ich ohne weiteres auf das Absperren des\nFahrzeuges verzichten",
+      "Ich stelle den Motor ab, lasse aber die Türe des Fahrerhauses geöffnet"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 124
+    },
+    "needs_review": false
+  },
+  {
+    "id": 511,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wodurch können Sie die Funktionsfähigkeit Ihrer Stützmuskulatur (z.B. der\nRückenmuskulatur) erhalten?",
+    "answers_de": [
+      "Durch gezielte gymnastische Übungen",
+      "Durch viel sitzen und liegen",
+      "Durch eine vorgebeugte Haltung während der Fahrt",
+      "Durch eine rückwärtsgebeugte Haltung während der Fahrt"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 124
+    },
+    "needs_review": false
+  },
+  {
+    "id": 512,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie beladen Sie Ihr Fahrzeug möglichst ergonomisch bzw. gesundheitsschonend?",
+    "answers_de": [
+      "Ich trage auf einmal so viel Gewicht, wie ich gerade noch heben kann",
+      "Ich gehe beim Heben von Lasten in die Knie und halten den Rücken gerade und nutze\nmöglichst Ladehilfen",
+      "Ich trage Lasten möglichst mit ausgestreckten Armen",
+      "Ich trage Lasten möglichst hinter dem Rücken"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 125
+    },
+    "needs_review": false
+  },
+  {
+    "id": 513,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wo treten die größten körperlichen Belastungen auf, wenn Sie Lasten falsch heben?",
+    "answers_de": [
+      "Im Lendenwirbelbereich",
+      "Am Schienbein",
+      "In den Kniegelenken",
+      "An den Halswirbeln"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 125
+    },
+    "needs_review": false
+  },
+  {
+    "id": 514,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie hebt man eine Last richtig?",
+    "answers_de": [
+      "Man beugt sich im Lendenwirbelbereich vor und hebt die Last mit möglichst gestreckten\nBeinen",
+      "Man hält die Last möglichst weit vom Körper entfernt",
+      "Man geht nach unten in die Hocke mit aufrechtem Rücken und gebeugten Knien. Die\nGewichte sollen nahe am Körper gehalten werden. Die Last soll zügig und gleichmäßig\nangehoben werden",
+      "Zuerst kniet man sich nieder, nimmt die Last in die Hände und steht danach auf"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 126
+    },
+    "needs_review": false
+  },
+  {
+    "id": 515,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Bei langen Fahrzeiten ohne Flüssigkeitszufuhr und mit starrer Beinhaltung besteht die\nGefahr...",
+    "answers_de": [
+      "eines Herzinfarktes",
+      "eines Schlaganfalles",
+      "eines Nierenversagens",
+      "eines Blutgerinnsels in den Beinvenen"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 126
+    },
+    "needs_review": false
+  },
+  {
+    "id": 516,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Andauernde, laute Radiomusik beim Lenken eines Fahrzeuges...",
+    "answers_de": [
+      "fördert die Konzentrationsfähigkeit",
+      "fördert die Durchblutung des Gehirns",
+      "trainiert und verbessert die Hörfähigkeit",
+      "vermindert die Konzentrationsfähigkeit"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 127
+    },
+    "needs_review": false
+  },
+  {
+    "id": 517,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Beim Lenken eines Fahrzeuges soll ich...",
+    "answers_de": [
+      "meine Sitzhaltung und Sitzposition möglichst nicht verändern und starr sitzen bleiben",
+      "meine Sitzhaltung und Sitzposition möglichst häufig verändern z.B. leicht nach vorn beugen,\nzurücklehnen",
+      "die Beine immer gestreckt halten und möglichst gar nicht beugen",
+      "die Beine immer gebeugt halten und gar nicht strecken"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 127
+    },
+    "needs_review": false
+  },
+  {
+    "id": 518,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Bei durchgetretenem Brems- oder Kupplungspedal...",
+    "answers_de": [
+      "sollen die Beine möglichst völlig gestreckt sein",
+      "sollen die Beine möglichst stark gebeugt sein",
+      "sollen die Beine leicht angewinkelt sein",
+      "ist die Stellung der Beine egal"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 128
+    },
+    "needs_review": false
+  },
+  {
+    "id": 519,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wirbelsäulenerkrankungen und Rückenschmerzen...",
+    "answers_de": [
+      "entstehen nur beim Tragen von zu schweren Lasten",
+      "kommen bei Berufskraftfahrern häufig vor",
+      "kommen bei Berufskraftfahrern seltener vor als bei Gelegenheitsfahrern",
+      "entstehen nur beim Heben von zu schweren Lasten"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 128
+    },
+    "needs_review": false
+  },
+  {
+    "id": 520,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was führt zu verbessertem Schlafverhalten?",
+    "answers_de": [
+      "Wenn ich vor dem Schlafengehen Entspannungstechniken anwende",
+      "Wenn ich vor dem Schlafengehen übermäßig fettreiche Mahlzeiten konsumiere",
+      "Wenn ich immer einen Mittagsschlaf halte",
+      "Wenn ich vor dem Schlafengehen übermäßig Alkohol konsumiere"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 129
+    },
+    "needs_review": false
+  },
+  {
+    "id": 521,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wodurch kann die Widerstandsfähigkeit gegen Stress erhöht werden?",
+    "answers_de": [
+      "Durch möglichst seltenes Ausüben von Sport",
+      "Durch regelmäßiges Mentaltraining",
+      "Durch regelmäßigen Konsum von Alkohol",
+      "Durch wenig Schlaf"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 129
+    },
+    "needs_review": false
+  },
+  {
+    "id": 522,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Flüssigkeiten und in welchen Mengen sollten Sie täglich trinken?",
+    "answers_de": [
+      "Wasser oder ungezuckerten Kräuter- oder Früchtetee (2 - 3 Liter)",
+      "Energy Drinks (2 Dosen)",
+      "Bier (1 Liter)",
+      "Mit Wasser verdünnten Wein (0,75 Liter)"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 130
+    },
+    "needs_review": false
+  },
+  {
+    "id": 523,
+    "ziffer": "3c",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Eine gute körperliche Kondition…",
+    "answers_de": [
+      "steigert die geistige Leistungsfähigkeit und Konzentrationsfähigkeit beim Autofahren",
+      "hat keine Auswirkungen auf die geistige Leistungsfähigkeit und Konzentrationsfähigkeit",
+      "vermindert die geistige Leistungsfähigkeit und Konzentrationsfähigkeit",
+      "erhält man automatisch beim langen Autofahren"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 130
+    },
+    "needs_review": false
+  },
+  {
+    "id": 541,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Die Tageszeit beeinflusst die Leistungsfähigkeit eines Menschen. Wann ist die\nLeistungsfähigkeit normalerweise am geringsten?",
+    "answers_de": [
+      "Zwischen 12 und 14 Uhr",
+      "Zwischen 2 und 4 Uhr",
+      "Zwischen 8 und 10 Uhr",
+      "Zwischen 17 und 19 Uhr"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 131
+    },
+    "needs_review": false
+  },
+  {
+    "id": 542,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie kann vorzeitiger Ermüdung und herabgesetzter Aufmerksamkeit vorgebeugt werden?",
+    "answers_de": [
+      "Durch günstige Ernährung (fettarm, keine Süßigkeiten) und ausreichende Trinkmenge",
+      "Durch möglichst langes Fahren ohne Pausen",
+      "Durch hohes Schlafdefizit",
+      "Sehr hohe warme Umgebungstemperatur im Fahrzeug"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 131
+    },
+    "needs_review": false
+  },
+  {
+    "id": 543,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Auswirkungen auf die kraftfahrspezifische Leistungsfähigkeit hat der Konsum von\nAlkohol?",
+    "answers_de": [
+      "Deutliche Leistungssteigerung",
+      "Verlängerung der Reaktionszeit",
+      "Verbesserung der manuellen Geschicklichkeit",
+      "Verbesserung der Konzentration"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 132
+    },
+    "needs_review": false
+  },
+  {
+    "id": 544,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Trifft diese Aussage zu: \"Beim Lenken eines Nutzfahrzeuges kann die Herzfrequenz auf 140-\n160 Schläge pro Minute steigen.\"",
+    "answers_de": [
+      "Nein, die Herzfrequenz hat mit dem Lenken eines Nutzfahrzeuges nichts zu tun",
+      "Nein, das ist viel zu hoch. Sie bewegt sich höchstens im Bereich zwischen 60-80 Schläge in\nder Minute in Stresssituationen",
+      "Nein, diese Aussage ist auch für Gefahrensituationen nicht richtig",
+      "Ja, diese Aussage ist richtig und darüber hinaus führt eine ständig zu hohe Herzfrequenz zu\npsychischem Stress und kann krank machen"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 132
+    },
+    "needs_review": false
+  },
+  {
+    "id": 545,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie hoch ist die durchschnittliche Herzfrequenz eines Menschen im Ruhezustand?",
+    "answers_de": [
+      "100 -120 Schläge in der Minute",
+      "180 - 200 Schläge in der Minute",
+      "60 - 80 Schläge in der Minute",
+      "Über 200 Schläge in der Minute"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 133
+    },
+    "needs_review": false
+  },
+  {
+    "id": 546,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Durch welches Essverhalten können Sie Ihre Leistungs- bzw. Konzentrationsfähigkeit positiv\nbeeinflussen?",
+    "answers_de": [
+      "Ich esse in meiner Mittagspause drei Leberkäsesemmeln",
+      "Ich esse in jeder Pause möglichst viel",
+      "Ich esse mehrere kleine, kohlehydratreiche, fettarme Mahlzeiten über den Tag verteilt",
+      "Ich esse nur einmal täglich, dafür jedoch eine vitaminreiche Mahlzeit"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 133
+    },
+    "needs_review": false
+  },
+  {
+    "id": 547,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie haben noch 300 km zu fahren und bemerken, dass Sie müde werden. Was sollten Sie tun?",
+    "answers_de": [
+      "Ich trinke einen Energy-Drink zum Aufputschen",
+      "Ich lege eine ausreichende Erholungspause ein und betätige mich dabei körperlich",
+      "Ich fahre weiter und hoffe darauf, dass sich meine Müdigkeit nicht so verstärkt, dass ich\nfahruntüchtig werde",
+      "Ich trinke einen Kaffee zum Aufputschen"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 134
+    },
+    "needs_review": false
+  },
+  {
+    "id": 548,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie stehen beim Fahren im dichten Stadtverkehr unter Zeitdruck. Was sollten Sie tun?",
+    "answers_de": [
+      "Ich fahre möglichst schnell und nütze dabei jede Gelegenheit zum Spurwechsel",
+      "Ich überschreite die vorgeschriebenen Geschwindigkeitsbeschränkungen so weit, dass kein\nFührerscheinentzug droht",
+      "Ich mache die verlorene Zeit wieder gut, indem ich zu den vor mir fahrenden Fahrzeugen\nknapper auffahre",
+      "Ich mache mir bewusst, dass schnelleres Fahren im Stadtverkehr meist nichts bringt und\nfahre normal weiter"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 134
+    },
+    "needs_review": false
+  },
+  {
+    "id": 549,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie fahren mit einem Nutzfahrzeug und werden bei einer Fahrpause auf einen halben Liter\nBier eingeladen. Wie verhalten Sie sich?",
+    "answers_de": [
+      "Ich trinke aus Kollegialität ein Bier mit, aber sicherlich kein Zweites",
+      "Ich lehne strikt ab, weil schon kleine Alkoholmengen beeinträchtigen können",
+      "Ich trinke ein Bier mit und nur wenn ich mich fit fühle, fahre ich weiter",
+      "Ich trinke ein Bier mit, weil ich damit den Alkoholwert von 0,5 Promille nicht erreiche."
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 135
+    },
+    "needs_review": false
+  },
+  {
+    "id": 550,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie haben gestern ausgiebig gefeiert und viel Alkohol getrunken. Nach wenigen Stunden\nSchlaf sollten Sie heute als Berufskraftfahrer fahren. Welches Verhalten wäre richtig?",
+    "answers_de": [
+      "Ich achte besonders aufmerksam auf das eigenen Befinden und fahre nur dann, wenn ich\nkeine Kopfschmerzen fühle",
+      "Ich nehme ein ausgiebiges Frühstück zu mir und fahre los, wenn ich mich gut fühle",
+      "Ich nehme aufputschende Medikamente ein und fahre vorsichtig los",
+      "Ich fahre nicht, weil noch lange Zeit die Gefahr einer Alkoholbeeinträchtigung in Form von\nRestalkohol besteht"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 135
+    },
+    "needs_review": false
+  },
+  {
+    "id": 551,
+    "ziffer": "3d",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Auswirkungen hat Stress auf den Körper?",
+    "answers_de": [
+      "Man wird ruhig und konzentriert",
+      "Häufiger Stress macht den Körper widerstandsfähig",
+      "Blutdruck und Herzfrequenz steigen und es kann zur Verringerung der\nInformationsverarbeitung im Gehirn kommen",
+      "Unter Stress trifft man leichter die richtigen Entscheidungen"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 136
+    },
+    "needs_review": false
+  },
+  {
+    "id": 571,
+    "ziffer": "3e",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie wollen in Österreich die Polizei alarmieren. Welche Notrufnummer ist dafür zu wählen?",
+    "answers_de": [
+      "122",
+      "133 oder 112",
+      "144",
+      "166"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 136
+    },
+    "needs_review": false
+  },
+  {
+    "id": 572,
+    "ziffer": "3e",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Wie lautet die einheitliche europäische Notfallnummer?",
+    "answers_de": [
+      "112",
+      "111",
+      "133",
+      "114"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 137
+    },
+    "needs_review": false
+  },
+  {
+    "id": 573,
+    "ziffer": "3e",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ein hinter Ihnen fahrender Mopedfahrer fährt auf Ihr Fahrzeug auf. Dadurch verletzt er sich,\nwill aber keine Verständigung der Polizei. Wie sollten Sie sich verhalten?",
+    "answers_de": [
+      "Ich leiste Erste Hilfe und verständige trotzdem sofort die Polizei",
+      "Ich verständige die Polizei nur dann, wenn sich der Mopedfahrer nicht ausweisen kann",
+      "Ich verständige in diesem Fall nur den nächsten Arzt",
+      "Es reicht aus, wenn ich Erste Hilfe leiste. Dann muss die Polizei nicht verständigt werden"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 137
+    },
+    "needs_review": false
+  },
+  {
+    "id": 574,
+    "ziffer": "3e",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Was kann zur besseren Verarbeitung eines Unfallerlebnisses beitragen?",
+    "answers_de": [
+      "Wenn ich starke Beruhigungsmittel einnehme, um sofort wieder fahren zu können",
+      "Wenn ich nicht mit anderen über das Unfallerlebnis spreche",
+      "Wenn ich auf den Schock Alkohol trinke",
+      "Wenn ich mir professionelle Hilfe hole, um das Unfallerlebnis aufzuarbeiten"
+    ],
+    "correct": [
+      3
+    ],
+    "correct_letters": [
+      "D"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 138
+    },
+    "needs_review": false
+  },
+  {
+    "id": 591,
+    "ziffer": "3f",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Hat Ihr Fahrverhalten Auswirkungen auf das Ansehen des Unternehmens, für das Sie fahren?",
+    "answers_de": [
+      "Nein, sicher nicht",
+      "Ja. Da Nutzfahrzeuge häufig Firmenaufschriften tragen, verbinden andere\nVerkehrsteilnehmer ein riskantes Fahrverhalten negativ mit meiner Firma",
+      "Nein. Die anderen Verkehrsteilnehmer verbinden mein Fahrverhalten nicht mit meiner\nFirma",
+      "Nein, solang mein Fahrzeug keine Firmenaufschrift trägt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 138
+    },
+    "needs_review": false
+  },
+  {
+    "id": 592,
+    "ziffer": "3f",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Warum sollten Sie im Fahrdienst auf den Zustand Ihrer Kleidung achten?",
+    "answers_de": [
+      "Saubere und unbeschädigte Kleidung bewirkt, dass Kunden ein positives Bild von mir und\nder Firma, für die ich fahre, gewinnen",
+      "Zerrissene Kleidung bewirkt, dass Kunden ein positives Bild von mir und der Firma, für die\nich fahre, gewinnen",
+      "Schmutzige Kleidung bewirkt, dass Kunden ein positives Bild von mir und der Firma, für die\nich fahre, gewinnen",
+      "Offensichtlich abgetragene Kleidung bewirkt, dass Kunden ein positives Bild von mir und\nder Firma, für die ich fahre, gewinnen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 139
+    },
+    "needs_review": false
+  },
+  {
+    "id": 593,
+    "ziffer": "3f",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Warum sollten Sie im Fahrdienst ruhig und besonnen mit Kunden sprechen?",
+    "answers_de": [
+      "Ruhiges sprechen bewirkt, dass Kunden ein positives Bild von mir und von der Firma, für die\nich fahre, gewinnen",
+      "Ruhiges sprechen bewirkt, dass Kunden ein unvorteilhaftes Bild von mir gewinnen",
+      "Ruhiges sprechen bewirkt, dass Kunden ein negatives Bild von der Firma, für die ich fahre,\ngewinnen",
+      "Besonnenes sprechen bewirkt, dass Kunden ein negatives Bild von der Firma, für die ich\nfahre, gewinnen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 139
+    },
+    "needs_review": false
+  },
+  {
+    "id": 594,
+    "ziffer": "3f",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Warum sollten Sie im Fahrdienst höflich mit Kunden umgehen?",
+    "answers_de": [
+      "Höflicher Umgang bewirkt, dass Kunden ein positives Bild von mir und von der Firma, für\ndie ich fahre, gewinnen",
+      "Höflicher Umgang bewirkt, dass Kunden ein unvorteilhaftes Bild von der Firma, für die ich\nfahre, gewinnen",
+      "Höflicher Umgang bewirkt, dass Kunden ein negatives Bild von mir gewinnen",
+      "Höflicher Umgang bewirkt, dass Kunden ein nur ein neutrales Bild von mir gewinnen"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 140
+    },
+    "needs_review": false
+  },
+  {
+    "id": 595,
+    "ziffer": "3f",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Hat der technische Zustand ihres Fahrzeuges Auswirkungen auf das Ansehen des\nUnternehmens, für das Sie fahren?",
+    "answers_de": [
+      "Nein, sicher nicht",
+      "Ja. Da Nutzfahrzeuge häufig Firmenaufschriften tragen, verbinden Kunden einen schlechten\ntechnischen Zustand meines Fahrzeuges negativ mit meiner Firma",
+      "Ja. Da Nutzfahrzeuge häufig Firmenaufschriften tragen, verbinden Kunden einen schlechten\ntechnischen Zustand meines Fahrzeuges positiv mit meiner Firma",
+      "Nein, solang mein Fahrzeug keine Firmenaufschrift trägt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 140
+    },
+    "needs_review": false
+  },
+  {
+    "id": 596,
+    "ziffer": "3f",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Hat die Sauberkeit ihres Fahrzeuges Auswirkungen auf das Ansehen des Unternehmens, für\ndas Sie fahren?",
+    "answers_de": [
+      "Nein, sicher nicht",
+      "Ja. Da Nutzfahrzeuge häufig Firmenaufschriften tragen, verbinden Kunden ein unsauberes\nFahrzeug negativ mit meiner Firma",
+      "Ja. Da Nutzfahrzeuge häufig Firmenaufschriften tragen, verbinden Kunden ein unsauberes\nFahrzeug positiv mit meiner Firma",
+      "Nein, solang mein Fahrzeug keine Firmenaufschrift trägt"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 141
+    },
+    "needs_review": false
+  },
+  {
+    "id": 621,
+    "ziffer": "3g",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Sie fahren Im Werkverkehr. Wann benötigen Sie keinen Fahrerqualifizierungsnachweis?",
+    "answers_de": [
+      "Wenn der Werkverkehr nur innerhalb Österreichs stattfindet",
+      "Wenn nur Materialien befördert werden, die ich zur Berufsausübung benötige und das\nLenken nicht die Haupttätigkeit darstellt",
+      "Wenn nur Materialen befördert werden, die im Eigentum des Gewerbeinhabers stehen",
+      "Wenn nur im Ortsgebiet gefahren wird"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 141
+    },
+    "needs_review": false
+  },
+  {
+    "id": 622,
+    "ziffer": "3g",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wann verliert der Fahrerqualifizierungsnachweis seine Gültigkeit?",
+    "answers_de": [
+      "Wenn die Lenkberechtigung entzogen worden ist",
+      "Wenn nicht alle 3 Jahren eine Weiterbildung erfolgt",
+      "Wenn nicht alle 5 Jahren eine Weiterbildung erfolgt",
+      "Wenn die Grundqualifikationsprüfung nicht alle 5 Jahre neu abgelegt wird"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 142
+    },
+    "needs_review": false
+  },
+  {
+    "id": 623,
+    "ziffer": "3g",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie lang ist ein Fahrerqualifizierungsnachweis gültig?",
+    "answers_de": [
+      "3 Jahre",
+      "4 Jahre",
+      "5 Jahre",
+      "6 Jahre"
+    ],
+    "correct": [
+      2
+    ],
+    "correct_letters": [
+      "C"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 142
+    },
+    "needs_review": false
+  },
+  {
+    "id": 624,
+    "ziffer": "3g",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wie ist die Dauer der Weiterbildung für die Verlängerung des\nFahrerqualifizierungsnachweises geregelt?",
+    "answers_de": [
+      "Es müssen mindestens 35 Stunden innerhalb von 3 Jahren nachgewiesen werden",
+      "Es müssen mindestens 35 Stunden innerhalb von 5 Jahren nachgewiesen werden",
+      "Es dürfen höchstens 25 Stunden innerhalb von 2 Jahren nachgewiesen werden",
+      "Es dürfen höchstens 30 Stunden innerhalb von 4 Jahren nachgewiesen werden"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 143
+    },
+    "needs_review": false
+  },
+  {
+    "id": 625,
+    "ziffer": "3g",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Wo kann in Österreich eine rechtsgültige Weiterbildung für die Verlängerung des\nFahrerqualifizierungsnachweises absolviert werden?",
+    "answers_de": [
+      "Bei einer ermächtigten Ausbildungsstätte",
+      "Bei jeder Person, die in ihrem Führerschein den Code \"95\" eingetragen hat",
+      "Bei jedem Güterbeförderungsunternehmen, das mehr als 5 LKW betreibt",
+      "Bei jeder Ausbildungsstätte, die Stapler- und Krankurse anbieten darf"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 143
+    },
+    "needs_review": false
+  },
+  {
+    "id": 626,
+    "ziffer": "3g",
+    "klasse": "C1, C1E, C, CE",
+    "frage_de": "Für welche Transporte sind neben dem Fahrerqualifizierungsnachweis Zusatzqualifikationen\nnotwendig?",
+    "answers_de": [
+      "Gefahrguttransporte sowie Transporte von Lebendtieren auf Langstrecken",
+      "Schwerlasttransporte",
+      "Temperaturgeführte Transporte",
+      "Autotransporte"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 144
+    },
+    "needs_review": false
+  },
+  {
+    "id": 700,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Sie wollen ein Fahrzeug mit digitalem Kontrollgerät lenken. Wie sollten Sie sich bei Fahrtende\nverhalten, wenn Ihre Fahrerkarte defekt geworden oder verloren gegangen ist?",
+    "answers_de": [
+      "Ich fertige einen Tagesausdruck an. Dieser Ausdruck ist mit meinem Namen und der\nNummer des Führerscheins oder Nummer der Fahrerkarte sowie meiner Unterschrift zu\nversehen. Sollten Tätigkeiten auf dem Ausdruck nicht aufscheinen, vermerke ich diese auf\ndem Ausdruck",
+      "Ich muss sämtliche Daten aus dem Kontrollgerät auslesen",
+      "Ich vermerke das Fahrtende in einer Notiz auf meinem Mobiltelefon",
+      "Ich fotografiere den im Display angezeigten Kilometerstand"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 147
+    },
+    "needs_review": false
+  },
+  {
+    "id": 701,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Ihre Fahrerkarte ist defekt geworden oder verloren gegangen. Innerhalb welcher Frist\nmüssen Sie eine Ersatzkarte beantragen?",
+    "answers_de": [
+      "Spätestens drei Tage nach dem Defekt oder Verlust der Fahrerkarte",
+      "Spätestens sieben Tage nach dem Defekt oder Verlust der Fahrerkarte",
+      "Spätestens 14 Tage nach dem Defekt oder Verlust der Fahrerkarte",
+      "Spätestens bei der Rückkunft zum Betriebsstandort"
+    ],
+    "correct": [
+      1
+    ],
+    "correct_letters": [
+      "B"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 148
+    },
+    "needs_review": false
+  },
+  {
+    "id": 702,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Tätigkeiten fallen unter den Begriff \"Bereitschaftszeit\"?",
+    "answers_de": [
+      "Wenn ich das Fahrzeug auf einer Fähre oder einem Zug begleite. Dabei darf ich den\nArbeitsplatz verlassen. Diese Zeiten und ihre voraussichtliche Dauer müssen mir vorab\nbekannt sein",
+      "Nur solche, bei denen ich das Fahrzeug belade",
+      "Wenn ich am Fahrzeug einen Radwechsel vornehme",
+      "Nur solche, bei denen ich das Fahrzeug entlade"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 148
+    },
+    "needs_review": false
+  },
+  {
+    "id": 703,
+    "ziffer": "2a",
+    "klasse": "C1, C1E, C, CE / D1, D1E, D, DE",
+    "frage_de": "Welche Tätigkeiten fallen unter den Begriff \"Bereitschaftszeit\"?",
+    "answers_de": [
+      "Wenn ich das Fahrzeug wegen eines Fahrverbotes abstellen muss. Dabei darf ich den\nArbeitsplatz verlassen. Diese Zeiten und ihre voraussichtliche Dauer müssen mir vorab\nbekannt sein",
+      "Nur solche, bei denen ich das Fahrzeug belade",
+      "Wenn ich am Fahrzeug einen Radwechsel vornehme",
+      "Nur solche, bei denen ich das Fahrzeug entlade"
+    ],
+    "correct": [
+      0
+    ],
+    "correct_letters": [
+      "A"
+    ],
+    "frage_ar": "",
+    "answers_ar": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "meta": {
+      "page": 149
+    },
+    "needs_review": false
+  }
+]
