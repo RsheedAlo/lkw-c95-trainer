@@ -22,6 +22,14 @@
         <select id="topicSelect"></select>
       </label>
 
+      <label class="control">
+        <span>Lernmodus</span>
+        <select id="learningModeSelect">
+          <option value="normal">Normal</option>
+          <option value="random">Zufallsreihenfolge</option>
+        </select>
+      </label>
+
       <button id="resetBtn" class="btn btn-ghost" title="Nur Lernstände löschen (Fragen bleiben)">Reset</button>
     </div>
   </header>
@@ -34,10 +42,6 @@
         <div>
           <div class="panel-title">Jetzt lernen</div>
           <div class="panel-sub">Wähle den Lernbereich nach Stufe.</div>
-        </div>
-        <div class="panel-actions">
-          <button class="btn btn-ghost" id="randomToggleBtn">Zufall aus</button>
-          <button class="btn btn-ghost" id="reshuffleBtn">Neu mischen</button>
         </div>
       </div>
       <div class="level-filters" id="levelFilters"></div>
