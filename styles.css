@@ -103,6 +103,7 @@ select{
 .panel-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px}
 .panel-title{font-size:17px;font-weight:800}
 .panel-sub{color:var(--muted);font-size:13px;margin-top:2px}
+.panel-actions{display:flex;gap:8px;flex-wrap:wrap}
 
 .stats{
   display:grid;
@@ -258,6 +259,12 @@ select{
   background:#fff;
   border:1px solid var(--line);
   color:var(--text);
+}
+
+.btn:disabled,
+.btn-ghost:disabled{
+  opacity:.5;
+  cursor:not-allowed;
 }
 
 .recent-list{

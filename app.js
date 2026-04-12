@@ -1,6 +1,7 @@
 const DATA_URL = "./data/questions_C.json";
 const LS_PROGRESS = "lkwTrainer.progress.v1";
 const LS_AR = "lkwTrainer.ar.v1";
+const LS_RANDOM_MODE = "lkwTrainer.randomMode.v1";
 
 const MAX_LEVEL = 5;
 const DEFAULT_FILTER = "level-0";
@@ -23,6 +24,8 @@ const topicSelect = document.getElementById("topicSelect");
 const resetBtn = document.getElementById("resetBtn");
 const statsEl = document.getElementById("stats");
 const levelFiltersEl = document.getElementById("levelFilters");
+const randomToggleBtn = document.getElementById("randomToggleBtn");
+const reshuffleBtn = document.getElementById("reshuffleBtn");
 
 const cardEl = document.getElementById("card");
 const emptyEl = document.getElementById("emptyState");
@@ -45,12 +48,14 @@ let PROGRESS = loadProgress();
 let AR_OVERRIDES = loadJson(LS_AR, {});
 
 let activeFilter = DEFAULT_FILTER;
+let randomMode = loadJson(LS_RANDOM_MODE, false) === true;
 let showArabic = false;
 let current = null;
 let answered = false;
 let sessionStep = 0;
 let repeatAtStepById = {};
 let lastAnswerContext = null;
+let randomRankById = {};
 
 init().catch(err => {
   console.error(err);
@@ -62,6 +67,7 @@ async function init() {
 
   buildTopicSelect();
   wireEvents();
+  rebuildRandomOrder();
   renderFilterChips();
   refreshView(true);
 }
@@ -81,6 +87,7 @@ function buildTopicSelect() {
 
 function wireEvents() {
   topicSelect.addEventListener("change", () => {
+    rebuildRandomOrder();
     lastAnswerContext = null;
     refreshView(true);
   });
@@ -109,6 +116,20 @@ function wireEvents() {
   nextBtn.addEventListener("click", () => {
     showNext();
   });
+
+  randomToggleBtn.addEventListener("click", () => {
+    randomMode = !randomMode;
+    saveJson(LS_RANDOM_MODE, randomMode);
+    rebuildRandomOrder();
+    lastAnswerContext = null;
+    refreshView(true);
+  });
+
+  reshuffleBtn.addEventListener("click", () => {
+    rebuildRandomOrder();
+    lastAnswerContext = null;
+    refreshView(true);
+  });
 }
 
 function renderFilterChips() {
@@ -122,6 +143,7 @@ function renderFilterChips() {
     btn.innerHTML = `<span>${escapeHtml(filter.label)}</span><b>${countForFilter(filter.id)}</b>`;
     btn.addEventListener("click", () => {
       activeFilter = filter.id;
+      rebuildRandomOrder();
       lastAnswerContext = null;
       refreshView(true);
     });
@@ -130,6 +152,7 @@ function renderFilterChips() {
 }
 
 function refreshView(resetQuestion = false) {
+  renderRandomControls();
   renderFilterChips();
   renderStats();
   renderRecentWrong();
@@ -194,6 +217,13 @@ function compareQueueItems(a, b) {
   const pb = getQueuePriority(b.q, b.st);
 
   if (pa !== pb) return pa - pb;
+
+  if (randomMode) {
+    const ar = getRandomRank(a.q.id);
+    const br = getRandomRank(b.q.id);
+    if (ar !== br) return ar - br;
+  }
+
   if (a.st.level !== b.st.level) return a.st.level - b.st.level;
 
   const aNever = a.st.lastAnsweredAt === 0 ? 0 : 1;
@@ -431,6 +461,30 @@ function getQuestionsForTopic() {
   return QUESTIONS.filter(q => topic === "Alle" || q.ziffer === topic);
 }
 
+function renderRandomControls() {
+  randomToggleBtn.textContent = randomMode ? "Zufall an" : "Zufall aus";
+  reshuffleBtn.disabled = !randomMode;
+}
+
+function rebuildRandomOrder() {
+  randomRankById = {};
+
+  if (!randomMode) return;
+
+  const ids = getFilteredQuestions().map(q => q.id);
+  const shuffled = shuffle([...ids]);
+  shuffled.forEach((id, idx) => {
+    randomRankById[id] = idx;
+  });
+}
+
+function getRandomRank(id) {
+  if (!(id in randomRankById)) {
+    randomRankById[id] = Object.keys(randomRankById).length;
+  }
+  return randomRankById[id];
+}
+
 function getProgress(id) {
   if (!PROGRESS[id]) {
     PROGRESS[id] = createDefaultProgress();
@@ -557,6 +611,14 @@ function trimText(text, max) {
 
 function clampNumber(value, min, max) {
   return Math.min(max, Math.max(min, Number(value) || 0));
+}
+
+function shuffle(items) {
+  for (let i = items.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [items[i], items[j]] = [items[j], items[i]];
+  }
+  return items;
 }
 
 function letter(i) {
